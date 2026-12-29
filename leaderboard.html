@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="en" class="dark" style="color-scheme: dark;">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Player Leaderboard - Numberslop Demon List</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #0b0c10;
+      color: #f3f4f6;
+      font-family: "Inter", ui-sans-serif, system-ui, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    /* --- FULL WIDTH HEADER --- */
+    .site-header {
+      width: 100%;
+      background: #000000;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+      padding: 28px 20px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .header-content {
+      width: 100%;
+      max-width: 1100px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .page-title {
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      font-size: 1.8rem;
+      font-weight: 800;
+      color: #ffffff;
+      letter-spacing: -0.03em;
+    }
+
+    .header-nav {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+    }
+
+    .nav-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 1.5px solid rgba(255, 255, 255, 0.2);
+      background: transparent;
+      color: #d1d5db;
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      font-size: 0.95rem;
+      font-weight: 700;
+      padding: 8px 20px;
+      border-radius: 2px;
+      text-transform: capitalize;
+      letter-spacing: 0.02em;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+    }
+
+    .nav-btn:hover {
+      background: rgba(255, 255, 255, 0.05);
+      border-color: rgba(255, 255, 255, 0.4);
+    }
+
+    .nav-btn.active {
+      border: 1.5px solid #06b6d4;
+      background: rgba(6, 182, 212, 0.08);
+      color: #67e8f9;
+    }
+
+    /* --- SUBMIT BUTTON --- */
+    .submit-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 1.5px solid #06b6d4;
+      background: rgba(6, 182, 212, 0.08);
+      color: #67e8f9;
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      font-size: 0.95rem;
+      font-weight: 700;
+      padding: 8px 20px;
+      border-radius: 2px;
+      text-transform: capitalize;
+      letter-spacing: 0.02em;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color 0.2s, color 0.2s;
+    }
+
+    .submit-btn:hover {
+      background: rgba(6, 182, 212, 0.2);
+      color: #a5f3fc;
+    }
+
+    /* --- MAIN CONTAINER --- */
+    .container {
+      width: 100%;
+      max-width: 1100px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      padding: 40px 20px;
+    }
+
+    /* Loading State */
+    .loading-state {
+      text-align: center;
+      padding: 60px 20px;
+      color: #6b7280;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 1.1rem;
+    }
+
+    /* --- Leaderboard Table --- */
+    .leaderboard-table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #000000;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 4px;
+      overflow: hidden;
+      table-layout: fixed; 
+    }
+
+    .leaderboard-table th {
+      background: #111111;
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: #9ca3af;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 16px 24px;
+      text-align: left;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      user-select: none;
+    }
+
+    .leaderboard-table th.sortable {
+      cursor: pointer;
+      transition: color 0.2s, background-color 0.2s;
+    }
+
+    .leaderboard-table th.sortable:hover {
+      color: #ffffff;
+      background: #1a1a1a;
+    }
+
+    .leaderboard-table th .sort-icon {
+      display: inline-block;
+      margin-left: 6px;
+      opacity: 0.4;
+      font-size: 0.75rem;
+      transition: opacity 0.2s;
+    }
+
+    .leaderboard-table th.sort-active {
+      color: #67e8f9;
+    }
+
+    .leaderboard-table th.sort-active .sort-icon {
+      opacity: 1;
+    }
+
+    .leaderboard-table td {
+      padding: 16px 24px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      font-size: 1.05rem;
+      color: #d1d5db;
+      vertical-align: middle;
+    }
+
+    .leaderboard-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .leaderboard-table tr:hover td {
+      background: rgba(255, 255, 255, 0.03);
+    }
+
+    /* Top 3 Highlighting */
+    .leaderboard-table tr.rank-1 td:first-child { color: #fbbf24; font-weight: 800; }
+    .leaderboard-table tr.rank-2 td:first-child { color: #9ca3af; font-weight: 800; }
+    .leaderboard-table tr.rank-3 td:first-child { color: #b45309; font-weight: 800; }
+
+    /* --- RAINBOW 100% BADGE (no glow) --- */
+    @keyframes rainbowBorder {
+      0%   { border-color: #ff0000; }
+      16%  { border-color: #ff9900; }
+      33%  { border-color: #ffee00; }
+      50%  { border-color: #00ff00; }
+      66%  { border-color: #00ccff; }
+      83%  { border-color: #6600ff; }
+      100% { border-color: #ff0000; }
+    }
+
+    @keyframes rainbowText {
+      0%   { color: #ff0000; }
+      16%  { color: #ff9900; }
+      33%  { color: #ffee00; }
+      50%  { color: #00ff00; }
+      66%  { color: #00ccff; }
+      83%  { color: #6600ff; }
+      100% { color: #ff0000; }
+    }
+
+    .rainbow-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-left: 10px;
+      font-size: 0.7rem;
+      font-family: "JetBrains Mono", monospace;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      padding: 2px 8px;
+      border-radius: 2px;
+      border: 1.5px solid;
+      animation: rainbowBorder 3s linear infinite;
+      text-transform: uppercase;
+      vertical-align: middle;
+      white-space: nowrap;
+    }
+
+    .rainbow-badge span {
+      animation: rainbowText 3s linear infinite;
+    }
+
+    /* Column Width Definitions */
+    .col-rank { width: 80px; }
+    .col-player { width: auto; min-width: 250px; }
+    .col-levels-count { width: 140px; }
+    .col-points { width: 110px; }
+    .col-levels-tags { width: 220px; }
+    .col-details { width: 100px; text-align: center; }
+
+    .rank-cell {
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      font-weight: 700;
+      font-size: 1.1rem;
+    }
+
+    .player-name {
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    .points-cell {
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      font-weight: 700;
+      color: #67e8f9;
+      font-size: 1.1rem;
+    }
+
+    .count-cell {
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      color: #9ca3af;
+    }
+
+    .level-tags-cell {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .level-tag {
+      display: inline-flex;
+      align-items: center;
+      border: 1px solid #06b6d4;
+      background: rgba(6, 182, 212, 0.08);
+      color: #67e8f9;
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 2px;
+      white-space: nowrap;
+    }
+
+    .level-tag.top-1 { border-color: #fbbf24; color: #fbbf24; background: rgba(251, 191, 36, 0.08); }
+    .level-tag.top-2 { border-color: #9ca3af; color: #d1d5db; background: rgba(156, 163, 175, 0.08); }
+    .level-tag.top-3 { border-color: #b45309; color: #f59e0b; background: rgba(180, 83, 9, 0.08); }
+
+    /* Expand Button */
+    .expand-btn {
+      width: 36px;
+      height: 36px;
+      background: transparent;
+      border: 1.5px solid #ffffff;
+      color: #ffffff;
+      font-size: 1.1rem;
+      font-weight: 900;
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      border-radius: 3px;
+      transition: background-color 0.2s, transform 0.2s;
+      margin: 0 auto;
+    }
+
+    .expand-btn:hover {
+      background: rgba(255, 255, 255, 0.15);
+    }
+
+    .expand-btn.active {
+      background: #ffffff;
+      color: #000000;
+      transform: rotate(180deg);
+    }
+
+    /* --- Player Details Panel --- */
+    .player-details-row td {
+      padding: 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      background: #050505;
+    }
+
+    .player-details-panel {
+      display: none;
+      padding: 28px;
+      animation: fadeIn 0.25s ease-out;
+    }
+
+    .player-details-panel.open {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .player-details-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .player-details-header h3 {
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: #ffffff;
+    }
+
+    .player-stats {
+      display: flex;
+      gap: 24px;
+    }
+
+    .stat-box {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+    }
+
+    .stat-val {
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: #67e8f9;
+    }
+
+    .stat-label {
+      font-size: 0.8rem;
+      color: #9ca3af;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      font-weight: 600;
+    }
+
+    .beaten-levels-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .beaten-level-item {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      background: #000000;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 3px;
+      padding: 12px 16px;
+      transition: border-color 0.2s;
+    }
+
+    .beaten-level-item:hover {
+      border-color: rgba(6, 182, 212, 0.4);
+    }
+
+    .bl-rank {
+      font-family: "JetBrains Mono", monospace;
+      font-weight: 800;
+      font-size: 1rem;
+      color: #67e8f9;
+      min-width: 50px;
+      flex-shrink: 0;
+    }
+
+    .bl-info {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .bl-name {
+      font-weight: 700;
+      color: #ffffff;
+      font-size: 1rem;
+      white-space: normal;
+      word-break: break-word;
+      overflow-wrap: anywhere;
+      line-height: 1.3;
+    }
+
+    .bl-mode {
+      font-size: 0.85rem;
+      color: #9ca3af;
+      margin-top: 4px;
+    }
+
+    .bl-points {
+      font-family: "JetBrains Mono", monospace;
+      font-weight: 700;
+      color: #67e8f9;
+      font-size: 0.95rem;
+      min-width: 70px;
+      text-align: right;
+      flex-shrink: 0;
+    }
+
+    .bl-link {
+      color: #38bdf8;
+      font-weight: 700;
+      text-decoration: none;
+      font-size: 0.9rem;
+      padding: 6px 12px;
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      border-radius: 3px;
+      transition: background-color 0.2s, color 0.2s;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .bl-link:hover {
+      background: rgba(56, 189, 248, 0.1);
+      color: #7dd3fc;
+    }
+
+    .empty-levels {
+      color: #6b7280;
+      font-style: italic;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 60px 20px;
+      color: #6b7280;
+      font-style: italic;
+      font-size: 1.1rem;
+    }
+
+    @media (max-width: 768px) {
+      .leaderboard-table th, 
+      .leaderboard-table td {
+        padding: 12px 16px;
+      }
+      .header-content {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+      }
+      .header-nav {
+        width: 100%;
+        flex-wrap: wrap;
+      }
+      .nav-btn, .submit-btn {
+        flex: 1;
+        text-align: center;
+      }
+      .hide-mobile {
+        display: none;
+      }
+      .leaderboard-table {
+        table-layout: auto;
+      }
+      .col-player { width: auto; }
+      .player-details-header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .player-stats {
+        width: 100%;
+        justify-content: space-between;
+      }
+      .beaten-level-item {
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+      .bl-link {
+        width: 100%;
+        text-align: center;
+        margin-top: 4px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- FULL WIDTH HEADER -->
+  <header class="site-header">
+    <div class="header-content">
+      <h1 class="page-title">Topslop Leaderboard</h1>
+      <div class="header-nav">
+        <a href="index.html" class="nav-btn">Home</a>
+        <a href="list.html" class="nav-btn">List</a>
+        <a href="leaderboard.html" class="nav-btn active">Leaderboard</a>
+        <a href="submit.html" class="submit-btn">Submit Run</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN LIST -->
+  <div class="container" id="leaderboard-container">
+    <div class="loading-state">Loading leaderboard data...</div>
+  </div>
+
+  <script>
+    let players = [];
+    let totalMods = 0;
+    let currentSort = { key: 'points', direction: 'desc' };
+    const openPanels = new Set();
+
+    async function fetchData() {
+      try {
+        const response = await fetch('mods.json');
+        if (!response.ok) throw new Error('Failed to load mods.json');
+        const levelsData = await response.json();
+        
+        buildLeaderboard(levelsData);
+        renderLeaderboard();
+      } catch (error) {
+        document.getElementById('leaderboard-container').innerHTML = `
+          <div class="empty-state" style="color: #ef4444;">
+            Error loading data: ${error.message}. <br><br>
+            <span style="font-size: 0.9rem; color: #9ca3af;">
+              (Note: If you are opening this file directly, your browser may block loading local JSON files due to CORS policy. Please use a local web server like Live Server or Python's http.server.)
+            </span>
+          </div>
+        `;
+        console.error(error);
+      }
+    }
+
+    // Points formula, based on 1-based rank.
+    function pointsForRank(rank) {
+      return Math.round(1000 / rank);
+    }
+
+    function buildLeaderboard(levelsData) {
+      const playerMap = new Map();
+
+      // Remove blacklisted mods first, then re-rank the survivors 1..N so no
+      // ranks are skipped and the top mod is always worth the full 1000 pts.
+      const countedLevels = levelsData
+        .filter(level => !level.blacklisted)
+        .map((level, idx) => ({ level, rank: idx + 1 }));
+
+      totalMods = countedLevels.length;
+
+      countedLevels.forEach(({ level, rank }) => {
+        const pts = pointsForRank(rank);
+
+        (level.victors || []).forEach(victor => {
+          if (!playerMap.has(victor.name)) {
+            playerMap.set(victor.name, {
+              name: victor.name,
+              completedLevels: [],
+              totalPoints: 0
+            });
+          }
+          const player = playerMap.get(victor.name);
+
+          // Avoid double-counting the same level for the same player
+          if (!player.completedLevels.find(l => l.rank === rank)) {
+            player.completedLevels.push({
+              rank,
+              name: level.name,
+              mode: level.mode,
+              runLink: victor.link
+            });
+            player.totalPoints += pts;
+          }
+        });
+      });
+
+      players = Array.from(playerMap.values());
+      players.sort((a, b) => {
+        if (b.totalPoints !== a.totalPoints) return b.totalPoints - a.totalPoints;
+        return b.completedLevels.length - a.completedLevels.length;
+      });
+    }
+
+    // Builds the HTML for one player's expanded details panel body.
+    function buildDetailsPanelHtml(player) {
+      const sortedLevels = [...player.completedLevels].sort((a, b) => a.rank - b.rank);
+      let levelsListHtml = '';
+      if (sortedLevels.length === 0) {
+        levelsListHtml = `<div class="empty-levels">No mods beaten yet.</div>`;
+      } else {
+        levelsListHtml = sortedLevels.map(l => {
+          const pts = pointsForRank(l.rank);
+          return `
+            <div class="beaten-level-item">
+              <div class="bl-rank">#${l.rank}</div>
+              <div class="bl-info">
+                <div class="bl-name">${l.name}</div>
+                ${l.mode ? `<div class="bl-mode">${l.mode}</div>` : ''}
+              </div>
+              <div class="bl-points">+${pts} pts</div>
+              ${l.runLink && l.runLink !== '#' ? `<a href="${l.runLink}" class="bl-link" target="_blank" rel="noopener">Watch Run</a>` : ''}
+            </div>
+          `;
+        }).join('');
+      }
+
+      return `
+        <div class="player-details-header">
+          <h3>${player.name}'s Stats</h3>
+          <div class="player-stats">
+            <div class="stat-box">
+              <span class="stat-val">${player.completedLevels.length}</span>
+              <span class="stat-label">Mods</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-val">${player.totalPoints}</span>
+              <span class="stat-label">Points</span>
+            </div>
+          </div>
+        </div>
+        <div class="beaten-levels-list">
+          ${levelsListHtml}
+        </div>
+      `;
+    }
+
+    function renderLeaderboard() {
+      const container = document.getElementById('leaderboard-container');
+      
+      if (players.length === 0) {
+        container.innerHTML = `<div class="empty-state">No players have beaten any mods yet.</div>`;
+        return;
+      }
+
+      const sortedPlayers = [...players].sort((a, b) => {
+        let valA, valB;
+        if (currentSort.key === 'name') {
+          valA = a.name.toLowerCase();
+          valB = b.name.toLowerCase();
+        } else if (currentSort.key === 'levels') {
+          valA = a.completedLevels.length;
+          valB = b.completedLevels.length;
+        } else {
+          valA = a.totalPoints;
+          valB = b.totalPoints;
+        }
+
+        if (valA < valB) return currentSort.direction === 'asc' ? -1 : 1;
+        if (valA > valB) return currentSort.direction === 'asc' ? 1 : -1;
+        return 0;
+      });
+
+      let html = `
+        <table class="leaderboard-table">
+          <thead>
+            <tr>
+              <th class="col-rank">Rank</th>
+              <th class="col-player sortable ${currentSort.key === 'name' ? 'sort-active' : ''}" data-sort="name">
+                Player <span class="sort-icon">${currentSort.key === 'name' ? (currentSort.direction === 'asc' ? '▲' : '▼') : '↕'}</span>
+              </th>
+              <th class="col-levels-count sortable hide-mobile ${currentSort.key === 'levels' ? 'sort-active' : ''}" data-sort="levels">
+                Mods Beaten <span class="sort-icon">${currentSort.key === 'levels' ? (currentSort.direction === 'asc' ? '▲' : '▼') : '↕'}</span>
+              </th>
+              <th class="col-points sortable ${currentSort.key === 'points' ? 'sort-active' : ''}" data-sort="points">
+                Points <span class="sort-icon">${currentSort.key === 'points' ? (currentSort.direction === 'asc' ? '▲' : '▼') : '↕'}</span>
+              </th>
+              <th class="col-levels-tags hide-mobile">Mods</th>
+              <th class="col-details">Details</th>
+            </tr>
+          </thead>
+          <tbody>
+      `;
+
+      sortedPlayers.forEach((player, index) => {
+        const rank = index + 1;
+        const isComplete = totalMods > 0 && player.completedLevels.length >= totalMods;
+
+        let rankClass = '';
+        if (rank === 1) rankClass = 'rank-1';
+        else if (rank === 2) rankClass = 'rank-2';
+        else if (rank === 3) rankClass = 'rank-3';
+
+        const isOpen = openPanels.has(player.name);
+        const sortedLevels = [...player.completedLevels].sort((a, b) => a.rank - b.rank);
+
+        // Show up to 8 chips total, including the "+N" overflow chip.
+        const MAX_TAGS = 8;
+        const total = sortedLevels.length;
+        const showCount = total > MAX_TAGS ? MAX_TAGS - 1 : total;
+        const visibleLevels = sortedLevels.slice(0, showCount);
+        const hiddenCount = total - showCount;
+
+        const levelTags = visibleLevels.map(l => {
+          let tagClass = '';
+          if (l.rank === 1) tagClass = 'top-1';
+          else if (l.rank === 2) tagClass = 'top-2';
+          else if (l.rank === 3) tagClass = 'top-3';
+          return `<span class="level-tag ${tagClass}">#${l.rank}</span>`;
+        }).join('');
+
+        const moreCount = hiddenCount > 0 ? `<span class="level-tag">+${hiddenCount}</span>` : '';
+
+        // The details row is always rendered, but hidden unless open.
+        // Toggling only flips the `open` class, so nothing is recreated and
+        // the rainbow badge animation never restarts.
+        const expandedHtml = `
+          <tr class="player-details-row" data-player-row="${escapeAttr(player.name)}" style="${isOpen ? '' : 'display: none;'}">
+            <td colspan="6">
+              <div class="player-details-panel ${isOpen ? 'open' : ''}" data-player-panel="${escapeAttr(player.name)}">
+                ${buildDetailsPanelHtml(player)}
+              </div>
+            </td>
+          </tr>
+        `;
+
+        html += `
+          <tr class="${rankClass}" data-player-row-main="${escapeAttr(player.name)}">
+            <td class="rank-cell col-rank">#${rank}</td>
+            <td class="col-player">
+              <div class="player-name">${player.name}${isComplete ? '<span class="rainbow-badge"><span>100%</span></span>' : ''}</div>
+            </td>
+            <td class="hide-mobile count-cell col-levels-count">${player.completedLevels.length}</td>
+            <td class="points-cell col-points">${player.totalPoints}</td>
+            <td class="hide-mobile col-levels-tags">
+              <div class="level-tags-cell">
+                ${levelTags} ${moreCount}
+              </div>
+            </td>
+            <td class="col-details">
+              <button class="expand-btn ${isOpen ? 'active' : ''}" aria-label="Toggle details" data-player-toggle="${escapeAttr(player.name)}">V</button>
+            </td>
+          </tr>
+          ${expandedHtml}
+        `;
+      });
+
+      html += `
+          </tbody>
+        </table>
+      `;
+
+      container.innerHTML = html;
+
+      // Sorting still re-renders (that's fine — sorting is a deliberate table rebuild).
+      document.querySelectorAll('.leaderboard-table th[data-sort]').forEach(th => {
+        th.addEventListener('click', () => {
+          const key = th.getAttribute('data-sort');
+          if (currentSort.key === key) {
+            currentSort.direction = currentSort.direction === 'asc' ? 'desc' : 'asc';
+          } else {
+            currentSort.key = key;
+            currentSort.direction = 'desc';
+          }
+          renderLeaderboard();
+        });
+      });
+
+      // Expansion is now handled in place: just toggle the panel's visibility
+      // and button state. The table DOM (and its running animations) stays put.
+      document.querySelectorAll('.expand-btn[data-player-toggle]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const playerName = btn.getAttribute('data-player-toggle');
+          const detailsRow = document.querySelector(
+            `tr.player-details-row[data-player-row="${cssEscape(playerName)}"]`
+          );
+          if (!detailsRow) return;
+          const panel = detailsRow.querySelector('.player-details-panel');
+          const isNowOpen = panel.classList.toggle('open');
+          detailsRow.style.display = isNowOpen ? '' : 'none';
+          btn.classList.toggle('active', isNowOpen);
+
+          if (isNowOpen) {
+            openPanels.add(playerName);
+          } else {
+            openPanels.delete(playerName);
+          }
+        });
+      });
+    }
+
+    // Escape a string for use in an HTML attribute value.
+    function escapeAttr(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/"/g, '&quot;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;');
+    }
+
+    // Escape a string for use inside a CSS attribute selector.
+    function cssEscape(str) {
+      return String(str).replace(/\\/g, '\\\\').replace(/"/g, '\\"');
+    }
+
+    fetchData();
+  </script>
+</body>
+</html>
