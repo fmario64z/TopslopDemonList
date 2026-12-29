@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en" class="dark" style="color-scheme: dark;">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The official ranking of the hardest Numberslop mods. Browse the list, watch victor runs, and submit your own.">
+  <meta name="theme-color" content="#0b0c10">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <title>Numberslop Demon List - Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #0b0c10;
+      color: #f3f4f6;
+      font-family: "Inter", ui-sans-serif, system-ui, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* --- Header & Navigation --- */
+    .site-header {
+      width: 100%;
+      background: #000000;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+      padding: 28px 20px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .header-content {
+      width: 100%;
+      max-width: 1100px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .page-title {
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      font-size: 1.8rem;
+      font-weight: 800;
+      color: #ffffff;
+      letter-spacing: -0.03em;
+      margin-right: auto;
+      padding-right: 16px;
+    }
+
+    .header-nav {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+      margin-left: auto;
+      flex-shrink: 0;
+    }
+
+    .nav-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 1.5px solid rgba(255, 255, 255, 0.2);
+      background: transparent;
+      color: #d1d5db;
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      font-size: 0.95rem;
+      font-weight: 700;
+      padding: 8px 20px;
+      border-radius: 2px;
+      text-transform: capitalize;
+      letter-spacing: 0.02em;
+      cursor: pointer;
+      transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+    }
+
+    .nav-btn:hover {
+      background: rgba(255, 255, 255, 0.05);
+      border-color: rgba(255, 255, 255, 0.4);
+    }
+
+    .nav-btn.active {
+      border: 1.5px solid #06b6d4;
+      background: rgba(6, 182, 212, 0.08);
+      color: #67e8f9;
+    }
+
+    .submit-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 1.5px solid #06b6d4;
+      background: rgba(6, 182, 212, 0.08);
+      color: #67e8f9;
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      font-size: 0.95rem;
+      font-weight: 700;
+      padding: 8px 20px;
+      border-radius: 2px;
+      text-transform: capitalize;
+      letter-spacing: 0.02em;
+      cursor: pointer;
+      transition: background-color 0.2s, color 0.2s;
+    }
+
+    .submit-btn:hover {
+      background: rgba(6, 182, 212, 0.2);
+      color: #a5f3fc;
+    }
+
+    /* --- Main Content --- */
+    main {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      flex: 1;
+    }
+
+    /* --- Hero Section --- */
+    .hero {
+      width: 100%;
+      max-width: 1100px;
+      padding: 50px 20px 40px;
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+    }
+
+    .hero-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    /* FIXED: Added JetBrains Mono here */
+    .hero-text h2 {
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      font-size: 1.8rem;
+      font-weight: 800;
+      color: #f3f4f6;
+      margin-bottom: 12px;
+      letter-spacing: -0.03em;
+    }
+
+    .hero-text p {
+      color: #9ca3af;
+      font-size: 1.1rem;
+      max-width: 650px;
+    }
+
+    .hero-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 1.5px solid #06b6d4;
+      background: rgba(6, 182, 212, 0.08);
+      color: #67e8f9;
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      font-size: 1.05rem;
+      font-weight: 700;
+      padding: 12px 28px;
+      border-radius: 2px;
+      transition: background-color 0.2s, color 0.2s;
+      white-space: nowrap;
+    }
+
+    .hero-btn:hover {
+      background: rgba(6, 182, 212, 0.2);
+      color: #a5f3fc;
+    }
+
+    .hero-btn svg {
+      margin-left: 8px;
+      width: 18px;
+      height: 18px;
+    }
+
+    /* --- Section Shared Styles --- */
+    .section-wrapper {
+      width: 100%;
+      max-width: 1100px;
+      padding: 20px 20px 40px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      margin-top: 20px;
+    }
+
+    .section-title {
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      font-size: 1.6rem;
+      font-weight: 800;
+      color: #ffffff;
+      margin-bottom: 30px;
+      margin-top: 20px;
+      letter-spacing: -0.03em;
+    }
+
+    .card-list {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .card-item {
+      background: #000000;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 4px;
+      padding: 24px;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card-item:hover {
+      border-color: rgba(255, 255, 255, 0.35);
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.6);
+    }
+
+    /* --- Changelog Specific --- */
+    .changelog-header {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+    }
+
+    .changelog-date {
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      color: #67e8f9;
+      font-size: 1.1rem;
+      font-weight: 700;
+    }
+
+    .changelog-version {
+      color: #ffffff;
+      font-size: 1.15rem;
+      font-weight: 700;
+    }
+
+    .changelog-content {
+      color: #d1d5db;
+      font-size: 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .changelog-content a {
+      color: #38bdf8;
+      font-weight: 600;
+      text-decoration: underline;
+      transition: color 0.15s;
+    }
+
+    .changelog-content a:hover {
+      color: #7dd3fc;
+    }
+
+    /* --- Rules Specific --- */
+    .rule-item h3 {
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      color: #67e8f9;
+      font-size: 1.15rem;
+      margin-bottom: 8px;
+      font-weight: 700;
+    }
+
+    .rule-item p {
+      color: #d1d5db;
+      font-size: 1rem;
+    }
+
+    /* --- Submit CTA Section --- */
+    .submit-section {
+      width: 100%;
+      max-width: 1100px;
+      padding: 0 20px 80px;
+      display: flex;
+      justify-content: center;
+    }
+
+    /* --- Footer --- */
+    .site-footer {
+      width: 100%;
+      background: #000000;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      padding: 22px 20px;
+      display: flex;
+      justify-content: center;
+      margin-top: auto;
+    }
+
+    .footer-content {
+      width: 100%;
+      max-width: 1100px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .footer-credit {
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: #9ca3af;
+      letter-spacing: 0.02em;
+      text-align: center;
+    }
+
+    .footer-credit .credit-name {
+      color: #67e8f9;
+      font-weight: 800;
+    }
+
+    /* --- Hero stats (small addition, uses existing palette) --- */
+    .hero-stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 28px;
+      color: #9ca3af;
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      font-size: 0.95rem;
+      font-weight: 600;
+      margin-top: 14px;
+    }
+
+    .hero-stats b {
+      color: #67e8f9;
+      font-weight: 800;
+    }
+
+    /* --- Responsive --- */
+    @media (max-width: 768px) {
+      .hero-top {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .header-content {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+      }
+      .header-nav {
+        width: 100%;
+        flex-wrap: wrap;
+        margin-left: 0;
+      }
+      .nav-btn, .submit-btn {
+        flex: 1;
+        text-align: center;
+      }
+      .page-title {
+        margin-right: 0;
+        padding-right: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header with Navigation -->
+  <header class="site-header">
+    <div class="header-content">
+      <h1 class="page-title">Numberslop Demon List</h1>
+      <div class="header-nav">
+        <a href="index.html" class="nav-btn active">Home</a>
+        <a href="list.html" class="nav-btn">List</a>
+        <a href="leaderboard.html" class="nav-btn">Leaderboard</a>
+        <a href="submit.html" class="submit-btn">Submit Run</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-top">
+        <div class="hero-text">
+          <h2>Numberslop Demonlist</h2>
+          <p>Have you heard about these really hard Numberslop mods? Have you ever wanted to see how hard they really are? Well, this website is exactly for that!</p>
+          <div class="hero-stats" id="hero-stats" hidden></div>
+        </div>
+        <a href="list.html" class="hero-btn">
+          Check it out
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- Changelog Section -->
+    <section class="section-wrapper">
+      <h2 class="section-title">Changelog</h2>
+      
+      <div class="card-list">
+        <!-- Update 1 -->
+        <div class="card-item">
+          <div class="changelog-header">
+            <span class="changelog-date">December 4, 2026</span>
+            <span class="changelog-version">Home</span>
+          </div>
+          <div class="changelog-content">
+            <p>I have added the Home page!</p>
+            <p>Also I made a few more changes like adding a search bar for mods and other things</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Easily Editable Rules Section -->
+    <section class="section-wrapper">
+      <h2 class="section-title">List Rules & Guidelines</h2>
+      
+      <div class="card-list">
+        <!-- Rule 1 -->
+        <div class="card-item rule-item">
+          <h3>1. Full Runs Required</h3>
+          <p>ALL of the runs are required to have the full YouTube video of the run attached to it. Platforms that aren't YouTube are not allowed.</p>
+        </div>
+        
+        <!-- Rule 2 -->
+        <div class="card-item rule-item">
+          <h3>2. No Cheating or Hacking</h3>
+          <p>I mean... it should be obvious, right? Just don't change the mod in any way, don't use gamebreaking bugs, and other stuff like that.</p>
+        </div>
+
+        <!-- Rule 3 -->
+        <div class="card-item rule-item">
+          <h3>3. No Mobile Ports</h3>
+          <p>You should NOT submit a run done on mobile. Why? Mobile devices give advantages to the hyperspeed mods, which is most of the list. Hyperspeed Baldis get stuck way more often and, obviously, it's easier to just run around with no threat than to actually play the mod.</p>
+        </div>
+
+        <!-- Rule 4 -->
+        <div class="card-item rule-item">
+          <h3>4. FPS Limits</h3>
+          <p>Do NOT change your HZs to below 60 (or 59.94) for Hyperspeed mods... or just for any mods in general (why would you do it for THESE?)</p>
+        </div>
+        
+        <!-- Rule 5 -->
+        <div class="card-item rule-item">
+          <h3>5. Quality Control</h3>
+          <p>If the mod is too low quality and has too many modes, then I can just pick one mode that I like or just not add the mod at all.
+          <br>This also counts if the mod is okay but just looks unpleasant (like Coperhagen)
+          <br>This rule can be ignored sometimes but I'm (Fixedone) the one who decides that</p>
+        </div>
+        
+        <!-- Rule 6 -->
+        <div class="card-item rule-item">
+          <h3>6. Me, Myself and I!</h3>
+          <p>If the run breaks any of the rules, I can and WILL reject and ignore it. It's also possible that I can reject a run for reasons NOT described here.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Submit CTA Section -->
+    <section class="submit-section">
+      <a href="submit.html" class="hero-btn">
+        Submit a Run
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+          <polyline points="22 4 12 14.01 9 11.01"></polyline>
+        </svg>
+      </a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-content">
+      <p class="footer-credit">Website managed by <a href="https://www.youtube.com/@thegreatfixedone"><span class="credit-name">Fixedone</span></a></p>
+    </div>
+  </footer>
+
+  <script>
+    // ---------------------------------------------------------------
+    // Data loading: fetch first (works on any host), bundled snapshot
+    // (js/data-fallback.js) as fallback so the site also works when
+    // opened directly from disk (file://).
+    // ---------------------------------------------------------------
+    let fallbackPromise = null;
+    function ensureFallbackData() {
+      if (!fallbackPromise) {
+        fallbackPromise = new Promise((resolve, reject) => {
+          const script = document.createElement('script');
+          script.src = 'js/data-fallback.js';
+          script.onload = () => resolve(window.FALLBACK_DATA);
+          script.onerror = () => reject(new Error('bundled snapshot missing'));
+          document.head.appendChild(script);
+        });
+      }
+      return fallbackPromise;
+    }
+
+    async function loadJSON(url, fallbackKey) {
+      try {
+        const response = await fetch(url);
+        if (!response.ok) throw new Error('HTTP ' + response.status);
+        return await response.json();
+      } catch (error) {
+        try {
+          const bundle = await ensureFallbackData();
+          if (bundle && bundle[fallbackKey] !== undefined) {
+            console.warn(`Could not fetch ${url} (${error.message}); using bundled snapshot.`);
+            return bundle[fallbackKey];
+          }
+        } catch (fallbackError) { /* rethrow original below */ }
+        throw error;
+      }
+    }
+
+    // Hero stats, computed live from levels.json.
+    (async () => {
+      const el = document.getElementById('hero-stats');
+      if (!el) return;
+      try {
+        const levels = await loadJSON('levels.json', 'levels');
+        const ranked = levels.filter(l => !l.blacklisted);
+        const players = new Set();
+        ranked.forEach(l => (l.victors || []).forEach(v => players.add(v.name)));
+        const runs = ranked.reduce((n, l) => n + (l.victors || []).length, 0);
+        el.innerHTML =
+          `<span><b>${ranked.length}</b> ranked mods</span>` +
+          `<span><b>${runs}</b> victor runs</span>` +
+          `<span><b>${players.size}</b> players</span>`;
+        el.hidden = false;
+      } catch (e) {
+        // No data available — silently hide the stats line.
+        el.hidden = true;
+      }
+    })();
+  </script>
+
+</body>
+</html>
