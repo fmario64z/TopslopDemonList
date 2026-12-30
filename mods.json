@@ -157,8 +157,9 @@
     "loops": null,
     "tags": [
       "Hyperspeed",
-      "Endurance",
-	  "Trouble"
+      "RNG",
+	  "Trouble",
+	  "Layout"
     ],
     "creator": "fmario64z",
     "verifier": "Chrshn",
@@ -311,7 +312,8 @@
     "loops": null,
     "tags": [
       "Hyperspeed",
-      "Endurance"
+      "RNG",
+	  "Layout"
     ],
     "creator": "fmario64z",
     "verifier": "fmario64z",
@@ -321,6 +323,26 @@
       {
         "name": "fmario64z",
         "link": "https://youtu.be/X4sJrRFtshM"
+      }
+    ]
+  },
+  {
+    "name": "floccinaucinihilipilificatiophobia",
+    "mode": null,
+    "notebooks": 777,
+    "loops": 111,
+    "tags": [
+      "Endurance",
+      "Hyperspeed"
+    ],
+    "creator": "corrupted",
+    "verifier": "corrupted",
+    "modLink": "https://gamebanana.com/mods/755500",
+    "videoUrl": "https://youtu.be/live/odokU-2syrk",
+    "victors": [
+      {
+        "name": "corrupted",
+        "link": "https://www.youtube.com/live/odokU-2syrk"
       }
     ]
   },
@@ -1246,7 +1268,8 @@
     "loops": null,
     "tags": [
       "Hyperspeed",
-      "RNG"
+      "RNG",
+	  "Layout"
     ],
     "creator": "fmario64z",
     "verifier": "fmario64z",
@@ -1540,7 +1563,7 @@
     ]
   },
   {
-    "blacklisted": true,
+    "blacklisted": false,
     "name": "GAMMA",
     "mode": "Story Mode",
     "notebooks": 37,
