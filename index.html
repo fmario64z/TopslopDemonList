@@ -3,10 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="The official ranking of the hardest Numberslop mods. Browse the list, watch victor runs, and submit your own.">
-  <meta name="theme-color" content="#0b0c10">
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <title>Numberslop Demon List - Home</title>
+  <title>Numberslop Demon List</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet">
@@ -25,15 +22,8 @@
       flex-direction: column;
       align-items: center;
       min-height: 100vh;
-      line-height: 1.6;
     }
 
-    a {
-      text-decoration: none;
-      color: inherit;
-    }
-
-    /* --- Header & Navigation --- */
     .site-header {
       width: 100%;
       background: #000000;
@@ -69,7 +59,7 @@
       flex-shrink: 0;
     }
 
-    .nav-btn {
+    .nav-btn, .submit-btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
@@ -83,6 +73,7 @@
       border-radius: 2px;
       text-transform: capitalize;
       letter-spacing: 0.02em;
+      text-decoration: none;
       cursor: pointer;
       transition: background-color 0.2s, color 0.2s, border-color 0.2s;
     }
@@ -92,28 +83,10 @@
       border-color: rgba(255, 255, 255, 0.4);
     }
 
-    .nav-btn.active {
-      border: 1.5px solid #06b6d4;
+    .nav-btn.active, .submit-btn {
+      border-color: #06b6d4;
       background: rgba(6, 182, 212, 0.08);
       color: #67e8f9;
-    }
-
-    .submit-btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      border: 1.5px solid #06b6d4;
-      background: rgba(6, 182, 212, 0.08);
-      color: #67e8f9;
-      font-family: "JetBrains Mono", ui-monospace, monospace;
-      font-size: 0.95rem;
-      font-weight: 700;
-      padding: 8px 20px;
-      border-radius: 2px;
-      text-transform: capitalize;
-      letter-spacing: 0.02em;
-      cursor: pointer;
-      transition: background-color 0.2s, color 0.2s;
     }
 
     .submit-btn:hover {
@@ -121,179 +94,470 @@
       color: #a5f3fc;
     }
 
-    /* --- Main Content --- */
-    main {
-      width: 100%;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      flex: 1;
-    }
-
-    /* --- Hero Section --- */
-    .hero {
+    /* ---- Search toolbar ---- */
+    .toolbar {
       width: 100%;
       max-width: 1100px;
-      padding: 50px 20px 40px;
+      padding: 28px 20px 0;
       display: flex;
-      flex-direction: column;
-      gap: 30px;
+      gap: 12px;
+      align-items: stretch;
     }
 
-    .hero-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-end;
-      gap: 20px;
-      flex-wrap: wrap;
-    }
-
-    /* FIXED: Added JetBrains Mono here */
-    .hero-text h2 {
-      font-family: "JetBrains Mono", ui-monospace, monospace;
-      font-size: 1.8rem;
-      font-weight: 800;
+    .search-input {
+      flex: 1;
+      min-width: 0;
+      background: #000000;
+      border: 1.5px solid rgba(255, 255, 255, 0.2);
       color: #f3f4f6;
-      margin-bottom: 12px;
-      letter-spacing: -0.03em;
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      font-size: 0.95rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      padding: 10px 16px;
+      border-radius: 2px;
+      outline: none;
+      transition: background-color 0.2s, border-color 0.2s;
     }
 
-    .hero-text p {
-      color: #9ca3af;
-      font-size: 1.1rem;
-      max-width: 650px;
+    .search-input::placeholder {
+      color: #6b7280;
+      font-weight: 500;
     }
 
-    .hero-btn {
+    .search-input:focus {
+      border-color: #06b6d4;
+      background: rgba(6, 182, 212, 0.05);
+    }
+
+    /* ---- Tag filter buttons ---- */
+    .tag-filter-bar {
+      width: 100%;
+      max-width: 1100px;
+      padding: 14px 20px 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .tag-filter-btn {
+      position: relative;
       display: inline-flex;
       align-items: center;
       justify-content: center;
+      border: 1.5px solid rgba(255, 255, 255, 0.2);
+      background: transparent;
+      color: #d1d5db;
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      font-size: 0.85rem;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 2px;
+      letter-spacing: 0.02em;
+      text-transform: capitalize;
+      cursor: pointer;
+      transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+    }
+
+    .tag-filter-btn:hover {
+      background: rgba(255, 255, 255, 0.05);
+      border-color: rgba(255, 255, 255, 0.4);
+    }
+
+    .tag-filter-btn.active {
+      border-color: #06b6d4;
+      background: rgba(6, 182, 212, 0.15);
+      color: #67e8f9;
+    }
+
+    .blacklist-filter-btn.active {
+      border-color: #ef4444;
+      background: rgba(239, 68, 68, 0.15);
+      color: #fca5a5;
+    }
+
+    .tag-filter-btn::before {
+      content: attr(data-tooltip);
+      position: absolute;
+      bottom: 100%;
+      left: 50%;
+      transform: translateX(-50%) translateY(2px);
+      background: #1a1a1a;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: #f3f4f6;
+      padding: 8px 12px;
+      border-radius: 3px;
+      font-family: "Inter", ui-sans-serif, system-ui, sans-serif;
+      font-size: 0.8rem;
+      font-weight: 500;
+      text-transform: none;
+      letter-spacing: normal;
+      width: max-content;
+      max-width: 220px;
+      white-space: normal;
+      text-align: center;
+      pointer-events: none;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.15s ease, transform 0.15s ease, visibility 0.15s;
+      z-index: 100;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.8);
+      line-height: 1.4;
+    }
+
+    .tag-filter-btn:hover::before {
+      opacity: 1;
+      visibility: visible;
+      transform: translateX(-50%) translateY(-8px);
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1100px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      padding: 40px 20px;
+      flex: 1;
+    }
+
+    .loading-state {
+      text-align: center;
+      padding: 60px 20px;
+      color: #6b7280;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 1.1rem;
+    }
+
+    .level-entry {
+      background: #000000;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 4px;
+      overflow: hidden;
+      transition: border-color 0.2s ease;
+    }
+
+    .level-entry:hover {
+      border-color: rgba(255, 255, 255, 0.35);
+    }
+
+    .level-entry.blacklisted,
+    .level-entry.blacklisted .card-top,
+    .level-entry.blacklisted .details-panel {
+      background: #1a0b0b;
+    }
+
+    .level-entry.blacklisted .card-thumbnail {
+      background: #241010;
+    }
+
+    .level-entry.blacklisted:hover {
+      border-color: rgba(239, 68, 68, 0.45);
+    }
+
+    .level-entry.blacklisted .tag-yellow {
+      border-color: #ef4444;
+      background: rgba(239, 68, 68, 0.08);
+      color: #fca5a5;
+    }
+
+    .level-entry.blacklisted .meta-link {
+      color: #ef4444;
+    }
+
+    .level-entry.blacklisted .meta-link:hover {
+      color: #fca5a5;
+    }
+
+    .card-top {
+      display: flex;
+      align-items: stretch;
+      min-height: 120px;
+      background: #000000;
+      position: relative;
+    }
+
+    .card-thumbnail {
+      width: 240px;
+      min-width: 240px;
+      background: #1a1a1a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .card-thumbnail img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .thumb-fallback {
+      color: #6b7280;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.78rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .card-info {
+      flex: 1;
+      padding: 16px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 6px;
+      min-width: 0;
+    }
+
+    .card-title-row {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      min-width: 0;
+    }
+
+    .card-title {
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      font-size: 1.45rem;
+      font-weight: 800;
+      color: #ffffff;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      letter-spacing: -0.03em;
+    }
+
+    .card-mode {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: #e5e7eb;
+      margin-bottom: 2px;
+    }
+
+    .card-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 2px;
+    }
+
+    .tag-yellow {
+      display: inline-flex;
+      align-items: center;
       border: 1.5px solid #06b6d4;
       background: rgba(6, 182, 212, 0.08);
       color: #67e8f9;
       font-family: "JetBrains Mono", ui-monospace, monospace;
-      font-size: 1.05rem;
+      font-size: 0.85rem;
       font-weight: 700;
-      padding: 12px 28px;
+      padding: 3px 12px;
       border-radius: 2px;
-      transition: background-color 0.2s, color 0.2s;
-      white-space: nowrap;
+      text-transform: capitalize;
+      letter-spacing: 0.02em;
     }
 
-    .hero-btn:hover {
-      background: rgba(6, 182, 212, 0.2);
-      color: #a5f3fc;
-    }
-
-    .hero-btn svg {
-      margin-left: 8px;
-      width: 18px;
-      height: 18px;
-    }
-
-    /* --- Section Shared Styles --- */
-    .section-wrapper {
-      width: 100%;
-      max-width: 1100px;
-      padding: 20px 20px 40px;
-      border-top: 1px solid rgba(255, 255, 255, 0.1);
-      margin-top: 20px;
-    }
-
-    .section-title {
-      font-family: "JetBrains Mono", ui-monospace, monospace;
-      font-size: 1.6rem;
-      font-weight: 800;
-      color: #ffffff;
-      margin-bottom: 30px;
-      margin-top: 20px;
-      letter-spacing: -0.03em;
-    }
-
-    .card-list {
+    .card-action {
       display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 24px;
+    }
+
+    .expand-btn {
+      width: 42px;
+      height: 42px;
+      background: transparent;
+      border: 1.5px solid #ffffff;
+      color: #ffffff;
+      font-size: 1.2rem;
+      font-weight: 900;
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      border-radius: 3px;
+      transition: background-color 0.2s, transform 0.2s;
+    }
+
+    .expand-btn:hover {
+      background: rgba(255, 255, 255, 0.15);
+    }
+
+    .expand-btn.active {
+      background: #ffffff;
+      color: #000000;
+      transform: rotate(180deg);
+    }
+
+    .details-panel {
+      display: none;
+      background: #000000;
+      border-top: 1px solid rgba(255, 255, 255, 0.2);
+      padding: 28px;
       flex-direction: column;
       gap: 20px;
     }
 
-    .card-item {
+    .details-panel.open {
+      display: flex;
+      animation: fadeIn 0.25s ease-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ---- Version tabs ---- */
+    .version-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .version-tab {
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      font-size: 0.95rem;
+      font-weight: 700;
+      padding: 9px 22px;
+      border-radius: 6px;
+      border: 1.5px solid rgba(255, 255, 255, 0.25);
+      background: transparent;
+      color: #e5e7eb;
+      cursor: pointer;
+      transition: background-color 0.15s, color 0.15s, border-color 0.15s;
+    }
+
+    .version-tab:hover {
+      border-color: rgba(255, 255, 255, 0.55);
+      background: rgba(255, 255, 255, 0.06);
+    }
+
+    .version-tab.active {
+      background: #ffffff;
+      color: #000000;
+      border-color: #ffffff;
+    }
+
+    .version-content {
+      display: flex;
+      gap: 28px;
+      align-items: flex-start;
+    }
+
+    .video-container {
+      flex: 1.35;
       background: #000000;
       border: 1px solid rgba(255, 255, 255, 0.15);
       border-radius: 4px;
-      padding: 24px;
-      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+      position: relative;
     }
 
-    .card-item:hover {
-      border-color: rgba(255, 255, 255, 0.35);
-      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.6);
+    .video-container iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      display: block;
     }
 
-    /* --- Changelog Specific --- */
-    .changelog-header {
+    .video-placeholder {
       display: flex;
-      align-items: baseline;
-      gap: 12px;
-      margin-bottom: 12px;
-      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      height: 100%;
+      color: #6b7280;
+      font-style: italic;
+      background: #111;
+      font-size: 0.95rem;
     }
 
-    .changelog-date {
-      font-family: "JetBrains Mono", ui-monospace, monospace;
-      color: #67e8f9;
-      font-size: 1.1rem;
-      font-weight: 700;
-    }
-
-    .changelog-version {
-      color: #ffffff;
-      font-size: 1.15rem;
-      font-weight: 700;
-    }
-
-    .changelog-content {
-      color: #d1d5db;
-      font-size: 1rem;
+    .meta-column {
+      flex: 1;
       display: flex;
       flex-direction: column;
-      gap: 12px;
+      gap: 20px;
+      font-size: 1.02rem;
     }
 
-    .changelog-content a {
-      color: #38bdf8;
+    .meta-group {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .meta-header {
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: #ffffff;
+      margin-bottom: 4px;
+    }
+
+    .meta-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      line-height: 1.4;
+    }
+
+    .meta-label {
+      color: #e5e7eb;
       font-weight: 600;
-      text-decoration: underline;
+    }
+
+    .meta-val {
+      color: #d1d5db;
+      font-weight: 500;
+      text-align: right;
+    }
+
+    .verifier-badge {
+      display: inline-block;
+      margin-left: 6px;
+      padding: 1px 6px;
+      font-size: 0.72rem;
+      font-family: "JetBrains Mono", monospace;
+      border: 1px solid #06b6d4;
+      background: rgba(6, 182, 212, 0.12);
+      color: #67e8f9;
+      border-radius: 2px;
+      vertical-align: middle;
+    }
+
+    .victor-right {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.85rem;
+      flex-shrink: 0;
+    }
+
+    .victor-date {
+      color: #9ca3af;
+    }
+
+    .meta-link {
+      color: #38bdf8;
+      font-weight: 700;
+      text-decoration: none;
       transition: color 0.15s;
     }
 
-    .changelog-content a:hover {
+    .meta-link:hover {
       color: #7dd3fc;
+      text-decoration: underline;
     }
 
-    /* --- Rules Specific --- */
-    .rule-item h3 {
-      font-family: "JetBrains Mono", ui-monospace, monospace;
-      color: #67e8f9;
-      font-size: 1.15rem;
-      margin-bottom: 8px;
-      font-weight: 700;
-    }
-
-    .rule-item p {
-      color: #d1d5db;
-      font-size: 1rem;
-    }
-
-    /* --- Submit CTA Section --- */
-    .submit-section {
-      width: 100%;
-      max-width: 1100px;
-      padding: 0 20px 80px;
-      display: flex;
-      justify-content: center;
-    }
-
-    /* --- Footer --- */
     .site-footer {
       width: 100%;
       background: #000000;
@@ -326,159 +590,49 @@
       font-weight: 800;
     }
 
-    /* --- Hero stats (small addition, uses existing palette) --- */
-    .hero-stats {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px 28px;
-      color: #9ca3af;
-      font-family: "JetBrains Mono", ui-monospace, monospace;
-      font-size: 0.95rem;
-      font-weight: 600;
-      margin-top: 14px;
-    }
-
-    .hero-stats b {
-      color: #67e8f9;
-      font-weight: 800;
-    }
-
-    /* --- Responsive --- */
-    @media (max-width: 768px) {
-      .hero-top {
-        flex-direction: column;
-        align-items: flex-start;
-      }
-      .header-content {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 16px;
-      }
-      .header-nav {
-        width: 100%;
-        flex-wrap: wrap;
-        margin-left: 0;
-      }
-      .nav-btn, .submit-btn {
-        flex: 1;
-        text-align: center;
-      }
-      .page-title {
-        margin-right: 0;
-        padding-right: 0;
-      }
+    @media (max-width: 680px) {
+      .card-top { flex-direction: column; }
+      .card-thumbnail { width: 100%; height: 180px; }
+      .card-action { padding: 0 16px 16px 16px; justify-content: flex-end; }
+      .version-content { flex-direction: column; }
+      .header-content { flex-direction: column; align-items: flex-start; gap: 16px; }
+      .header-nav { width: 100%; flex-wrap: wrap; margin-left: 0; }
+      .nav-btn, .submit-btn { flex: 1; text-align: center; }
+      .page-title { margin-right: 0; padding-right: 0; }
+      .toolbar { flex-direction: column; align-items: stretch; }
     }
   </style>
 </head>
 <body>
 
-  <!-- Header with Navigation -->
   <header class="site-header">
     <div class="header-content">
-      <h1 class="page-title">Numberslop Demon List</h1>
+      <h1 class="page-title">Topslop Demon List</h1>
       <div class="header-nav">
-        <a href="index.html" class="nav-btn active">Home</a>
-        <a href="list.html" class="nav-btn">List</a>
+        <a href="index.html" class="nav-btn">Home</a>
+        <a href="list.html" class="nav-btn active">List</a>
         <a href="leaderboard.html" class="nav-btn">Leaderboard</a>
         <a href="submit.html" class="submit-btn">Submit Run</a>
       </div>
     </div>
   </header>
 
-  <main>
-    <!-- Hero Section -->
-    <section class="hero">
-      <div class="hero-top">
-        <div class="hero-text">
-          <h2>Numberslop Demonlist</h2>
-          <p>Have you heard about these really hard Numberslop mods? Have you ever wanted to see how hard they really are? Well, this website is exactly for that!</p>
-          <div class="hero-stats" id="hero-stats" hidden></div>
-        </div>
-        <a href="list.html" class="hero-btn">
-          Check it out
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <line x1="5" y1="12" x2="19" y2="12"></line>
-            <polyline points="12 5 19 12 12 19"></polyline>
-          </svg>
-        </a>
-      </div>
-    </section>
+  <div class="toolbar">
+    <input
+      id="search-input"
+      class="search-input"
+      type="text"
+      placeholder="Search names or tags...  (use #tag for tag-only)"
+      autocomplete="off"
+      spellcheck="false"
+      aria-label="Search levels by name or tag">
+  </div>
 
-    <!-- Changelog Section -->
-    <section class="section-wrapper">
-      <h2 class="section-title">Changelog</h2>
-      
-      <div class="card-list">
-        <!-- Update 1 -->
-        <div class="card-item">
-          <div class="changelog-header">
-            <span class="changelog-date">December 4, 2026</span>
-            <span class="changelog-version">Home</span>
-          </div>
-          <div class="changelog-content">
-            <p>I have added the Home page!</p>
-            <p>Also I made a few more changes like adding a search bar for mods and other things</p>
-          </div>
-        </div>
-      </div>
-    </section>
+  <div class="tag-filter-bar" id="tag-filter-bar"></div>
 
-    <!-- Easily Editable Rules Section -->
-    <section class="section-wrapper">
-      <h2 class="section-title">List Rules & Guidelines</h2>
-      
-      <div class="card-list">
-        <!-- Rule 1 -->
-        <div class="card-item rule-item">
-          <h3>1. Full Runs Required</h3>
-          <p>ALL of the runs are required to have the full YouTube video of the run attached to it. Platforms that aren't YouTube are not allowed.</p>
-        </div>
-        
-        <!-- Rule 2 -->
-        <div class="card-item rule-item">
-          <h3>2. No Cheating or Hacking</h3>
-          <p>I mean... it should be obvious, right? Just don't change the mod in any way, don't use gamebreaking bugs, and other stuff like that.</p>
-        </div>
-
-        <!-- Rule 3 -->
-        <div class="card-item rule-item">
-          <h3>3. No Mobile Ports</h3>
-          <p>You should NOT submit a run done on mobile. Why? Mobile devices give advantages to the hyperspeed mods, which is most of the list. Hyperspeed Baldis get stuck way more often and, obviously, it's easier to just run around with no threat than to actually play the mod.</p>
-        </div>
-
-        <!-- Rule 4 -->
-        <div class="card-item rule-item">
-          <h3>4. FPS Limits</h3>
-          <p>Do NOT change your HZs to below 60 (or 59.94) for Hyperspeed mods... or just for any mods in general (why would you do it for THESE?)</p>
-        </div>
-        
-        <!-- Rule 5 -->
-        <div class="card-item rule-item">
-          <h3>5. Quality Control</h3>
-          <p>If the mod is too low quality and has too many modes, then I can just pick one mode that I like or just not add the mod at all.
-          <br>This also counts if the mod is okay but just looks unpleasant (like Coperhagen)
-          <br>This rule can be ignored sometimes but I'm (Fixedone) the one who decides that</p>
-        </div>
-        
-        <!-- Rule 6 -->
-        <div class="card-item rule-item">
-          <h3>6. Me, Myself and I!</h3>
-          <p>If the run breaks any of the rules, I can and WILL reject and ignore it. It's also possible that I can reject a run for reasons NOT described here.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- Submit CTA Section -->
-    <section class="submit-section">
-      <a href="submit.html" class="hero-btn">
-        Submit a Run
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
-          <polyline points="22 4 12 14.01 9 11.01"></polyline>
-        </svg>
-      </a>
-    </section>
-  </main>
+  <div class="container" id="levels-container">
+    <div class="loading-state">Loading levels...</div>
+  </div>
 
   <footer class="site-footer">
     <div class="footer-content">
@@ -487,63 +641,661 @@
   </footer>
 
   <script>
-    // ---------------------------------------------------------------
-    // Data loading: fetch first (works on any host), bundled snapshot
-    // (js/data-fallback.js) as fallback so the site also works when
-    // opened directly from disk (file://).
-    // ---------------------------------------------------------------
-    let fallbackPromise = null;
-    function ensureFallbackData() {
-      if (!fallbackPromise) {
-        fallbackPromise = new Promise((resolve, reject) => {
-          const script = document.createElement('script');
-          script.src = 'js/data-fallback.js';
-          script.onload = () => resolve(window.FALLBACK_DATA);
-          script.onerror = () => reject(new Error('bundled snapshot missing'));
-          document.head.appendChild(script);
+    let openPanelIndex = -1;
+    const selectedTags = new Set();
+    let showBlacklisted = false;
+
+    const TAG_DESCRIPTIONS = {
+      "hyperspeed": "Mods that have a really fast Baldi in them",
+      "rng": "Mods that require a lot of luck",
+      "endurance": "Mods that take a lot of time to beat (30+ minutes)",
+      "layout": "Mods that have the School Layout significantly changed, making finding the notebooks harder",
+      "trouble": "Mods that have multiple Baldis in them",
+      "blacklisted": "Mods made by problematic people. The mods do not count on the leaderboards, so there's no reason to beat them"
+    };
+
+    const THUMB_QUALITIES = ['maxresdefault', 'sddefault', 'hqdefault', 'mqdefault'];
+    const levelsStore = [];
+
+    function safeUrl(url, fallback = '#') {
+      if (!url) return fallback;
+      const trimmed = String(url).trim();
+      if (/^file:\/\//i.test(trimmed) || /^[a-zA-Z]:\\/.test(trimmed)) return fallback;
+      return trimmed;
+    }
+
+    function getYouTubeId(url) {
+      const clean = safeUrl(url, '');
+      if (!clean) return null;
+      const cleanUrl = clean.replace(/^h(https?:\/\/)/i, '$1');
+      const regExp = /^.*(youtu.be\/|v\/|u\/\w\/|embed\/|watch\?v=|&v=)([^#&?]*).*/;
+      const match = cleanUrl.match(regExp);
+      if (match && match[2].length === 11) return match[2];
+      if (cleanUrl.length === 11) return cleanUrl;
+      return null;
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function showThumbFallback(wrap) {
+      wrap.innerHTML = '<span class="thumb-fallback">No Thumbnail</span>';
+    }
+
+    function attachThumbFallback(img, wrap, urls) {
+      let i = 0;
+      const advance = () => {
+        i++;
+        if (i < urls.length) img.src = urls[i];
+        else showThumbFallback(wrap);
+      };
+      img.addEventListener('load', () => {
+        if (img.naturalWidth <= 120) advance();
+      });
+      img.addEventListener('error', advance);
+    }
+
+    function getVersions(lvl) {
+      if (Array.isArray(lvl.versions) && lvl.versions.length > 0) {
+        return lvl.versions;
+      }
+      // Single-version fallback when `versions` isn't present on an entry.
+      return [{
+        label: lvl.versionLabel || 'V1.0',
+        mode: lvl.mode || null,
+        notebooks: lvl.notebooks,
+        loops: lvl.loops,
+        creator: lvl.creator,
+        verifier: lvl.verifier,
+        videoUrl: lvl.videoUrl,
+        customThumbnail: lvl.customThumbnail,
+        victors: Array.isArray(lvl.victors) ? lvl.victors : []
+      }];
+    }
+
+    async function fetchLevels() {
+      const container = document.getElementById('levels-container');
+      try {
+        const response = await fetch('mods.json');
+        if (!response.ok) throw new Error('Failed to load mods.json');
+        const levelsData = await response.json();
+        renderLevels(Array.isArray(levelsData) ? levelsData : []);
+      } catch (error) {
+        container.innerHTML = `
+          <div class="loading-state" style="color: #ef4444;">
+            Error loading data: ${escapeHtml(error.message)}. <br><br>
+            <span style="font-size: 0.9rem; color: #9ca3af;">
+              (Note: If you are opening this file directly, your browser may block loading local JSON files due to CORS policy. Please use a local web server like Live Server or Python's http.server.)
+            </span>
+          </div>
+        `;
+      }
+    }
+
+    function renderLevels(levelsData) {
+      const container = document.getElementById('levels-container');
+      container.innerHTML = '';
+      levelsStore.length = 0;
+
+      const frag = document.createDocumentFragment();
+      levelsData.forEach((lvl, idx) => {
+        levelsStore.push(lvl);
+        frag.appendChild(buildCard(lvl, idx));
+      });
+
+      container.appendChild(frag);
+
+      const noResults = document.createElement('div');
+      noResults.className = 'loading-state';
+      noResults.id = 'no-results';
+      noResults.style.display = 'none';
+      noResults.textContent = 'No levels match your search.';
+      container.appendChild(noResults);
+
+      buildTagFilters(levelsData);
+      applyFilter();
+    }
+
+    function buildTagFilters(levelsData) {
+      const bar = document.getElementById('tag-filter-bar');
+      if (!bar) return;
+      bar.innerHTML = '';
+
+      const seen = new Map();
+      levelsData.forEach(lvl => {
+        (lvl.tags || []).forEach(t => {
+          const display = String(t);
+          const key = display.toLowerCase();
+          if (!seen.has(key)) seen.set(key, display);
+        });
+      });
+
+      const hasBlacklisted = levelsData.some(lvl => lvl.blacklisted);
+      if (seen.size === 0 && !hasBlacklisted) {
+        bar.style.display = 'none';
+        return;
+      }
+
+      bar.style.display = 'flex';
+
+      Array.from(seen.entries())
+        .sort((a, b) => a[0].localeCompare(b[0]))
+        .forEach(([key, display]) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'tag-filter-btn';
+          btn.textContent = display;
+          btn.dataset.tag = key;
+          btn.setAttribute('data-tooltip', TAG_DESCRIPTIONS[key] || `Filter by the "${display}" tag`);
+          if (selectedTags.has(key)) btn.classList.add('active');
+
+          btn.addEventListener('click', () => {
+            if (selectedTags.has(key)) {
+              selectedTags.delete(key);
+              btn.classList.remove('active');
+            } else {
+              selectedTags.add(key);
+              btn.classList.add('active');
+            }
+            applyFilter();
+          });
+          bar.appendChild(btn);
+        });
+
+      if (hasBlacklisted) {
+        const blBtn = document.createElement('button');
+        blBtn.type = 'button';
+        blBtn.className = 'tag-filter-btn blacklist-filter-btn';
+        blBtn.textContent = 'Blacklisted';
+        blBtn.setAttribute('aria-label', 'Toggle blacklisted levels');
+        blBtn.setAttribute('data-tooltip', TAG_DESCRIPTIONS['blacklisted']);
+        if (showBlacklisted) blBtn.classList.add('active');
+
+        blBtn.addEventListener('click', () => {
+          showBlacklisted = !showBlacklisted;
+          blBtn.classList.toggle('active', showBlacklisted);
+          applyFilter();
+        });
+        bar.appendChild(blBtn);
+      }
+    }
+
+    function getVersionThumb(ver) {
+      const customThumb = safeUrl(ver.customThumbnail, '');
+      if (customThumb) return { customThumb, urls: [] };
+      const videoId = getYouTubeId(ver.videoUrl);
+      const urls = videoId
+        ? THUMB_QUALITIES.map(q => `https://i.ytimg.com/vi/${videoId}/${q}.jpg`)
+        : [];
+      return { customThumb: '', urls };
+    }
+
+    function buildCard(lvl, idx) {
+      const rank = idx + 1;
+      const versions = getVersions(lvl);
+      const firstVer = versions[0] || {};
+
+      const card = document.createElement('div');
+      card.className = 'level-entry';
+      if (lvl.blacklisted) card.classList.add('blacklisted');
+
+      card.dataset.name = String(lvl.name || '').toLowerCase();
+      card.dataset.levelName = String(lvl.name || '');
+      card.dataset.origRank = String(rank);
+
+      const tagList = Array.isArray(lvl.tags) ? lvl.tags.map(t => String(t).toLowerCase()) : [];
+      card.dataset.tags = '|' + tagList.join('|') + '|';
+      card.dataset.blacklisted = lvl.blacklisted ? '1' : '0';
+
+      const top = document.createElement('div');
+      top.className = 'card-top';
+
+      // Thumbnail
+      const thumbWrap = document.createElement('div');
+      thumbWrap.className = 'card-thumbnail';
+      const { customThumb, urls } = getVersionThumb(firstVer);
+
+      if (customThumb || urls.length > 0) {
+        const img = document.createElement('img');
+        img.alt = `${lvl.name} Thumbnail`;
+        img.loading = 'lazy';
+        img.decoding = 'async';
+        img.width = 240;
+        img.height = 135;
+
+        if (customThumb) {
+          img.src = customThumb;
+          img.addEventListener('error', () => showThumbFallback(thumbWrap));
+        } else {
+          img.src = urls[0];
+          attachThumbFallback(img, thumbWrap, urls);
+        }
+        thumbWrap.appendChild(img);
+      } else {
+        showThumbFallback(thumbWrap);
+      }
+      top.appendChild(thumbWrap);
+
+      // Info
+      const info = document.createElement('div');
+      info.className = 'card-info';
+
+      const titleRow = document.createElement('div');
+      titleRow.className = 'card-title-row';
+      const title = document.createElement('h2');
+      title.className = 'card-title';
+      title.textContent = `#${rank} ${lvl.name}`;
+      titleRow.appendChild(title);
+      info.appendChild(titleRow);
+
+      const mode = document.createElement('div');
+      mode.className = 'card-mode';
+      mode.id = `mode-${idx}`;
+      if (firstVer.mode) mode.textContent = firstVer.mode;
+      else mode.style.display = 'none';
+      info.appendChild(mode);
+
+      const tags = document.createElement('div');
+      tags.className = 'card-tags';
+      (lvl.tags || []).forEach(t => {
+        const tag = document.createElement('span');
+        tag.className = 'tag-yellow';
+        tag.textContent = t;
+        tags.appendChild(tag);
+      });
+      info.appendChild(tags);
+      top.appendChild(info);
+
+      // Expand button
+      const action = document.createElement('div');
+      action.className = 'card-action';
+      const btn = document.createElement('button');
+      btn.className = 'expand-btn';
+      btn.type = 'button';
+      btn.setAttribute('aria-label', 'Toggle details');
+      btn.textContent = 'V';
+      btn.addEventListener('click', () => toggleDetails(idx));
+      action.appendChild(btn);
+      top.appendChild(action);
+      card.appendChild(top);
+
+      // Details panel
+      const panel = document.createElement('div');
+      panel.className = 'details-panel';
+      panel.id = `panel-${idx}`;
+
+      if (versions.length > 1) {
+        const tabs = document.createElement('div');
+        tabs.className = 'version-tabs';
+        tabs.id = `tabs-${idx}`;
+        versions.forEach((ver, vIdx) => {
+          const tab = document.createElement('button');
+          tab.type = 'button';
+          tab.className = 'version-tab' + (vIdx === 0 ? ' active' : '');
+          tab.textContent = ver.label || `V${vIdx + 1}.0`;
+          tab.addEventListener('click', () => selectVersion(idx, vIdx));
+          tabs.appendChild(tab);
+        });
+        panel.appendChild(tabs);
+      }
+
+      const content = document.createElement('div');
+      content.className = 'version-content';
+
+      const videoBox = document.createElement('div');
+      videoBox.className = 'video-container';
+      videoBox.id = `video-${idx}`;
+      content.appendChild(videoBox);
+
+      const metaCol = document.createElement('div');
+      metaCol.className = 'meta-column';
+      metaCol.id = `meta-${idx}`;
+      content.appendChild(metaCol);
+
+      panel.appendChild(content);
+      card.appendChild(panel);
+
+      renderVersionDetails(idx, 0, false, videoBox, metaCol);
+      return card;
+    }
+
+    function renderVersionDetails(cardIdx, versionIdx, shouldLoadIframe, videoBoxEl, metaColEl) {
+      const lvl = levelsStore[cardIdx];
+      if (!lvl) return;
+      const ver = getVersions(lvl)[versionIdx] || {};
+
+      const tabsEl = document.getElementById(`tabs-${cardIdx}`);
+      if (tabsEl) {
+        Array.from(tabsEl.children).forEach((tab, i) => {
+          tab.classList.toggle('active', i === versionIdx);
         });
       }
-      return fallbackPromise;
-    }
 
-    async function loadJSON(url, fallbackKey) {
-      try {
-        const response = await fetch(url);
-        if (!response.ok) throw new Error('HTTP ' + response.status);
-        return await response.json();
-      } catch (error) {
-        try {
-          const bundle = await ensureFallbackData();
-          if (bundle && bundle[fallbackKey] !== undefined) {
-            console.warn(`Could not fetch ${url} (${error.message}); using bundled snapshot.`);
-            return bundle[fallbackKey];
+      const modeEl = document.getElementById(`mode-${cardIdx}`);
+      if (modeEl) {
+        if (ver.mode) {
+          modeEl.textContent = ver.mode;
+          modeEl.style.display = '';
+        } else {
+          modeEl.textContent = '';
+          modeEl.style.display = 'none';
+        }
+      }
+
+      const videoBox = videoBoxEl || document.getElementById(`video-${cardIdx}`);
+      const metaCol = metaColEl || document.getElementById(`meta-${cardIdx}`);
+      if (!videoBox || !metaCol) return;
+
+      const videoId = getYouTubeId(ver.videoUrl);
+      const embedUrl = videoId ? `https://www.youtube.com/embed/${videoId}` : '';
+      videoBox.dataset.embed = embedUrl;
+      videoBox.dataset.empty = videoId ? '0' : '1';
+
+      if (shouldLoadIframe && embedUrl) {
+        videoBox.innerHTML = '';
+        const iframe = document.createElement('iframe');
+        iframe.src = embedUrl;
+        iframe.title = 'YouTube video player';
+        iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+        iframe.allowFullscreen = true;
+        iframe.loading = 'lazy';
+        videoBox.appendChild(iframe);
+      } else {
+        videoBox.innerHTML = '';
+        const placeholder = document.createElement('div');
+        placeholder.className = 'video-placeholder';
+        placeholder.textContent = videoId ? 'Click to load video' : 'No Video Available';
+        videoBox.appendChild(placeholder);
+      }
+
+      metaCol.innerHTML = '';
+
+      const modGroup = document.createElement('div');
+      modGroup.className = 'meta-group';
+      modGroup.appendChild(headerRow('Mod Information'));
+      modGroup.appendChild(linkRow('Mod Link', 'Here', lvl.modLink));
+      modGroup.appendChild(textRow('Creator', ver.creator));
+      modGroup.appendChild(textRow('Verifier', ver.verifier));
+
+      const hasNb = ver.notebooks !== undefined && ver.notebooks !== null && ver.notebooks !== '';
+      if (hasNb) {
+        const nbVal = (ver.loops !== undefined && ver.loops !== null && ver.loops !== '')
+          ? `${ver.notebooks} / ${ver.loops}`
+          : `${ver.notebooks}`;
+        modGroup.appendChild(textRow('Notebooks', nbVal));
+      }
+      metaCol.appendChild(modGroup);
+
+      const vicGroup = document.createElement('div');
+      vicGroup.className = 'meta-group';
+      vicGroup.appendChild(headerRow('Victors'));
+
+      const victors = Array.isArray(ver.victors) ? ver.victors : [];
+      const validVictors = victors.filter(v => v && v.name && v.name !== 'None');
+
+      if (validVictors.length > 0) {
+        validVictors.forEach(v => {
+          const row = document.createElement('div');
+          row.className = 'meta-row';
+
+          const nameWrap = document.createElement('span');
+          nameWrap.className = 'meta-label';
+          nameWrap.textContent = v.name;
+
+          if (v.isVerifier || (ver.verifier && v.name === ver.verifier)) {
+            const badge = document.createElement('span');
+            badge.className = 'verifier-badge';
+            badge.textContent = 'Verifier';
+            nameWrap.appendChild(badge);
           }
-        } catch (fallbackError) { /* rethrow original below */ }
-        throw error;
+          row.appendChild(nameWrap);
+
+          const right = document.createElement('div');
+          right.className = 'victor-right';
+
+          if (v.date) {
+            const dateEl = document.createElement('span');
+            dateEl.className = 'victor-date';
+            dateEl.textContent = v.date;
+            right.appendChild(dateEl);
+          }
+
+          const safeVictorLink = safeUrl(v.link, '');
+          if (safeVictorLink) {
+            const link = document.createElement('a');
+            link.href = safeVictorLink;
+            link.className = 'meta-link';
+            link.target = '_blank';
+            link.rel = 'noopener';
+            link.textContent = 'Watch Run';
+            right.appendChild(link);
+          }
+
+          row.appendChild(right);
+          vicGroup.appendChild(row);
+        });
+      } else {
+        const row = document.createElement('div');
+        row.className = 'meta-row';
+        const span = document.createElement('span');
+        span.className = 'meta-val';
+        span.style.color = '#6b7280';
+        span.style.fontStyle = 'italic';
+        span.textContent = 'None yet';
+        row.appendChild(span);
+        vicGroup.appendChild(row);
+      }
+      metaCol.appendChild(vicGroup);
+    }
+
+    function selectVersion(cardIdx, versionIdx) {
+      const panel = document.getElementById(`panel-${cardIdx}`);
+      const isOpen = panel && panel.classList.contains('open');
+      renderVersionDetails(cardIdx, versionIdx, isOpen);
+    }
+
+    function headerRow(text) {
+      const d = document.createElement('div');
+      d.className = 'meta-header';
+      d.textContent = text;
+      return d;
+    }
+
+    function textRow(label, value) {
+      const row = document.createElement('div');
+      row.className = 'meta-row';
+      const l = document.createElement('span');
+      l.className = 'meta-label';
+      l.textContent = label;
+      const v = document.createElement('span');
+      v.className = 'meta-val';
+      v.textContent = value ?? '';
+      row.appendChild(l);
+      row.appendChild(v);
+      return row;
+    }
+
+    function linkRow(label, text, href) {
+      const row = document.createElement('div');
+      row.className = 'meta-row';
+      const l = document.createElement('span');
+      l.className = 'meta-label';
+      l.textContent = label;
+      const a = document.createElement('a');
+      a.href = safeUrl(href, '#');
+      a.className = 'meta-link';
+      a.target = '_blank';
+      a.rel = 'noopener';
+      a.textContent = text;
+      row.appendChild(l);
+      row.appendChild(a);
+      return row;
+    }
+
+    // ---------------------------------------------------------------
+    // Search / filtering
+    // ---------------------------------------------------------------
+    const searchInput = document.getElementById('search-input');
+
+    function updateRanks() {
+      const container = document.getElementById('levels-container');
+      if (!container) return;
+      const cards = container.querySelectorAll('.level-entry');
+
+      if (showBlacklisted) {
+        cards.forEach(card => {
+          const title = card.querySelector('.card-title');
+          if (title) title.textContent = `#${card.dataset.origRank} ${card.dataset.levelName}`;
+        });
+      } else {
+        let counter = 0;
+        cards.forEach(card => {
+          if (card.dataset.blacklisted === '1') return;
+          counter++;
+          const title = card.querySelector('.card-title');
+          if (title) title.textContent = `#${counter} ${card.dataset.levelName}`;
+        });
       }
     }
 
-    // Hero stats, computed live from levels.json.
-    (async () => {
-      const el = document.getElementById('hero-stats');
-      if (!el) return;
-      try {
-        const levels = await loadJSON('levels.json', 'levels');
-        const ranked = levels.filter(l => !l.blacklisted);
-        const players = new Set();
-        ranked.forEach(l => (l.victors || []).forEach(v => players.add(v.name)));
-        const runs = ranked.reduce((n, l) => n + (l.victors || []).length, 0);
-        el.innerHTML =
-          `<span><b>${ranked.length}</b> ranked mods</span>` +
-          `<span><b>${runs}</b> victor runs</span>` +
-          `<span><b>${players.size}</b> players</span>`;
-        el.hidden = false;
-      } catch (e) {
-        // No data available — silently hide the stats line.
-        el.hidden = true;
-      }
-    })();
-  </script>
+    function cardMatches(card, tokens) {
+      if (card.dataset.blacklisted === '1' && !showBlacklisted) return false;
+      const name = card.dataset.name || '';
+      const tags = card.dataset.tags || '';
 
+      for (const tag of selectedTags) {
+        if (tags.indexOf('|' + tag + '|') === -1) return false;
+      }
+
+      for (let i = 0; i < tokens.length; i++) {
+        const token = tokens[i];
+        if (token.charAt(0) === '#') {
+          const tagToken = token.slice(1);
+          if (!tagToken) continue;
+          if (tags.indexOf('|' + tagToken + '|') === -1) return false;
+        } else if (name.indexOf(token) === -1 && tags.indexOf(token) === -1) {
+          return false;
+        }
+      }
+      return true;
+    }
+
+    function applyFilter() {
+      const container = document.getElementById('levels-container');
+      if (!container || !searchInput) return;
+
+      const tokens = searchInput.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+      const cards = container.querySelectorAll('.level-entry');
+      let visible = 0;
+
+      cards.forEach(card => {
+        const show = cardMatches(card, tokens);
+        card.style.display = show ? '' : 'none';
+
+        if (show) {
+          visible++;
+        } else {
+          const panel = card.querySelector('.details-panel');
+          if (panel && panel.classList.contains('open')) {
+            const idx = Number(panel.id.slice('panel-'.length));
+            closePanel(idx);
+            if (openPanelIndex === idx) openPanelIndex = -1;
+          }
+        }
+      });
+
+      const noResults = document.getElementById('no-results');
+      if (noResults) {
+        noResults.style.display = (visible === 0 && cards.length > 0) ? 'block' : 'none';
+      }
+      updateRanks();
+    }
+
+    if (searchInput) searchInput.addEventListener('input', applyFilter);
+
+    // ---------------------------------------------------------------
+    // Panel toggle
+    // ---------------------------------------------------------------
+    function closePanel(index) {
+      const panel = document.getElementById(`panel-${index}`);
+      if (!panel) return;
+      const btn = panel.previousElementSibling.querySelector('.expand-btn');
+      const videoBox = document.getElementById(`video-${index}`);
+
+      panel.classList.remove('open');
+      if (btn) btn.classList.remove('active');
+
+      if (videoBox && videoBox.querySelector('iframe')) {
+        videoBox.querySelectorAll('iframe').forEach(f => {
+          f.src = 'about:blank';
+          f.remove();
+        });
+        const placeholder = document.createElement('div');
+        placeholder.className = 'video-placeholder';
+        placeholder.textContent = videoBox.dataset.empty === '1'
+          ? 'No Video Available'
+          : 'Click to load video';
+        videoBox.appendChild(placeholder);
+      }
+    }
+
+    function openPanel(index) {
+      const panel = document.getElementById(`panel-${index}`);
+      if (!panel) return;
+      const btn = panel.previousElementSibling.querySelector('.expand-btn');
+      const videoBox = document.getElementById(`video-${index}`);
+
+      panel.classList.add('open');
+      if (btn) btn.classList.add('active');
+
+      const embedUrl = videoBox.dataset.embed;
+      if (embedUrl && videoBox.dataset.empty !== '1' && !videoBox.querySelector('iframe')) {
+        videoBox.innerHTML = '';
+        const iframe = document.createElement('iframe');
+        iframe.src = embedUrl;
+        iframe.title = 'YouTube video player';
+        iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+        iframe.allowFullscreen = true;
+        iframe.loading = 'lazy';
+        videoBox.appendChild(iframe);
+      }
+    }
+
+    function toggleDetails(index) {
+      if (openPanelIndex !== -1 && openPanelIndex !== index) {
+        closePanel(openPanelIndex);
+      }
+
+      const panel = document.getElementById(`panel-${index}`);
+      const isOpen = panel.classList.contains('open');
+
+      if (isOpen) {
+        closePanel(index);
+        openPanelIndex = -1;
+      } else {
+        openPanel(index);
+        openPanelIndex = index;
+      }
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', fetchLevels, { once: true });
+    } else {
+      fetchLevels();
+    }
+
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden && openPanelIndex !== -1) {
+        closePanel(openPanelIndex);
+        openPanelIndex = -1;
+      }
+    });
+  </script>
 </body>
 </html>
