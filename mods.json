@@ -2,7 +2,7 @@
   {
     "name": "28 ROUND 3",
     "mode": "Raig Mode",
-    "notebooks": 288 / 16,
+    "notebooks": "288 / 16",
     "loops": 18,
     "tags": [
       "Ultraspeed",
@@ -29,7 +29,7 @@
     {
       "label": "V28.8",
       "mode": "Buffed Version (v28.8)",
-	  "notebooks": 288 / 16,
+	  "notebooks": "288 / 16",
       "loops": 18,
       "creator": "BMGperson",
       "verifier": "JohnDoesRandom",
@@ -48,7 +48,7 @@
 	{
       "label": "V28.28",
       "mode": "Nerfed Version (v28.28)",
-	  "notebooks": 288 / 16,
+	  "notebooks": "288 / 16",
       "loops": 18,
       "creator": "BMGperson",
       "verifier": "OP Duh",
@@ -123,7 +123,7 @@
     "name": "Sleeping God",
     "blacklisted": true,
     "mode": "Fraud Mode",
-    "notebooks": 1000 / 10,
+    "notebooks": "1000 / 10",
     "loops": 100,
     "tags": [
       "Endurance"
