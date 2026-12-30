@@ -610,7 +610,7 @@
     "notebooks": 113,
     "loops": null,
     "tags": [
-      "Hyperspeed"
+      "Ultraspeed"
     ],
     "creator": "EVIL SPONG THE ARSON MAN",
     "verifier": "evilcherry123123",
@@ -626,7 +626,7 @@
   {
     "name": "ULTRADEATH",
     "blacklisted": false,
-    "tags": ["Hyperspeed"],
+    "tags": ["Ultraspeed"],
     "modLink": "https://gamebanana.com/mods/740793",
     "versions": [
     {
@@ -1009,7 +1009,7 @@
     "notebooks": 7,
     "loops": null,
     "tags": [
-      "Hyperspeed"
+      "Ultraspeed"
     ],
     "creator": "blueBlueYellowXD",
     "verifier": "Fixedone",
@@ -1221,40 +1221,6 @@
       {
         "name": "Ash",
         "link": "https://www.youtube.com/watch?v=2AbGjLH4tno&t=25s"
-      }
-    ]
-  },
-  {
-    "name": "TREE(67)",
-    "mode": "Story Mode",
-    "notebooks": 167,
-    "loops": null,
-    "tags": [],
-    "creator": "SR_41",
-    "verifier": "JohnDoesRandom",
-    "modLink": "https://gamebanana.com/mods/732106",
-    "videoUrl": "https://youtu.be/2xKIp-80JXo",
-    "victors": [
-      {
-        "name": "JohnDoesRandom",
-        "link": "https://youtu.be/2xKIp-80JXo"
-      }
-    ]
-  },
-  {
-    "name": "TREE(67)",
-    "mode": "Cubed Mode",
-    "notebooks": 200,
-    "loops": null,
-    "tags": [],
-    "creator": "SR_41",
-    "verifier": "JohnDoesRandom",
-    "modLink": "https://gamebanana.com/mods/732106",
-    "videoUrl": "https://youtu.be/2xKIp-80JXo",
-    "victors": [
-      {
-        "name": "JohnDoesRandom",
-        "link": "https://youtu.be/2xKIp-80JXo"
       }
     ]
   },
@@ -1549,6 +1515,44 @@
       {
         "name": "Danzlon",
         "link": "https://www.youtube.com/watch?v=B3_O7VmIxpM"
+      }
+    ]
+  },
+  {
+    "name": "TREE(67)",
+    "mode": "Cubed Mode",
+    "notebooks": 200,
+    "loops": null,
+    "tags": [
+		"Hyperspeed"
+	],
+    "creator": "SR_41",
+    "verifier": "JohnDoesRandom",
+    "modLink": "https://gamebanana.com/mods/732106",
+    "videoUrl": "https://youtu.be/2xKIp-80JXo",
+    "victors": [
+      {
+        "name": "JohnDoesRandom",
+        "link": "https://youtu.be/2xKIp-80JXo"
+      }
+    ]
+  },
+  {
+    "name": "TREE(67)",
+    "mode": "Story Mode",
+    "notebooks": 167,
+    "loops": null,
+    "tags": [
+		"Hyperspeed"
+	],
+    "creator": "SR_41",
+    "verifier": "JohnDoesRandom",
+    "modLink": "https://gamebanana.com/mods/732106",
+    "videoUrl": "https://youtu.be/2xKIp-80JXo",
+    "victors": [
+      {
+        "name": "JohnDoesRandom",
+        "link": "https://youtu.be/2xKIp-80JXo"
       }
     ]
   },
@@ -2072,7 +2076,7 @@
     "notebooks": 177,
     "loops": null,
     "tags": [
-      "Hyperspeed"
+      "Ultraspeed"
     ],
     "creator": "blueBlueYellowXD",
     "verifier": "Fixedone",
