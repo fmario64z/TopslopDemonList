@@ -1,19 +1,40 @@
 [
   {
     "name": "28 ROUND 3",
-    "mode": "Buffed Version (v28.8)",
+    "mode": "Raig Mode",
     "notebooks": 288,
-    "loops": null,
+    "loops": 16,
     "tags": [
-      "Hyperspeed",
+      "Ultraspeed",
       "RNG",
       "Endurance"
     ],
     "creator": "BMGperson",
     "verifier": "JohnDoesRandom",
     "modLink": "https://gamebanana.com/mods/744228",
-    "videoUrl": "https://youtu.be/RzBERIxB9Gc?si=YS-QLA7AT3vyAXXl",
+    "videoUrl": "https://www.youtube.com/watch?v=VmEDF9QjJdU&pp=0gcJCfMIAYcqIYzv",
     "victors": [
+      {
+        "name": "JohnDoesRandom",
+        "link": "https://www.youtube.com/watch?v=VmEDF9QjJdU&pp=0gcJCfMIAYcqIYzv"
+      }
+    ]
+  },
+  {
+  "name": "28 ROUND 3",
+  "blacklisted": false,
+  "tags": ["Hyperspeed", "RNG", "Endurance"],
+  "modLink": "https://gamebanana.com/mods/678894",
+  "versions": [
+    {
+      "label": "V28.8",
+      "mode": "Buffed Version (v28.8)",
+	  "notebooks": 288,
+      "loops": 16,
+      "creator": "BMGperson",
+      "verifier": "JohnDoesRandom",
+      "videoUrl": "https://youtu.be/RzBERIxB9Gc?si=YS-QLA7AT3vyAXXl",
+      "victors": [
       {
         "name": "JohnDoesRandom",
         "link": "https://youtu.be/RzBERIxB9Gc?si=YS-QLA7AT3vyAXXl"
@@ -23,22 +44,16 @@
         "link": "https://youtu.be/TQTcd092a98?si=5CxN2sM7gtWVwoNa"
       }
     ]
-  },
-  {
-    "name": "28 ROUND 3",
-    "mode": "v28.28",
-    "notebooks": 288,
-    "loops": 16,
-    "tags": [
-      "Hyperspeed",
-      "RNG",
-      "Endurance"
-    ],
-    "creator": "BMGperson",
-    "verifier": "OP Duh",
-    "modLink": "https://gamebanana.com/mods/744228",
-    "videoUrl": "https://youtu.be/IdnUQtQ8nrQ",
-    "victors": [
+    },
+	{
+      "label": "V28.28",
+      "mode": "Nerfed Version (v28.28)",
+	  "notebooks": 288,
+      "loops": 16,
+      "creator": "BMGperson",
+      "verifier": "OP Duh",
+      "videoUrl": "https://youtu.be/IdnUQtQ8nrQ",
+      "victors": [
       {
         "name": "OP Duh",
         "link": "https://youtu.be/IdnUQtQ8nrQ"
@@ -48,6 +63,8 @@
         "link": "https://youtu.be/P2hBdXCNQ3g?si=ifhyPBtm_M62-XbP"
       }
     ]
+    }
+  ]
   },
   {
     "name": "C H E E T A H",
@@ -2760,7 +2777,38 @@
         "link": "https://www.youtube.com/watch?v=NzyO1e_2QSM"
       }
     ]
-    }
+    },
+	{
+      "label": "V1.3",
+      "mode": "New Character Tweaked Version (v1.2)",
+      "notebooks": 60,
+      "loops": null,
+      "creator": "thytheethoe",
+      "verifier": "larpinixon",
+      "videoUrl": "https://youtu.be/iWwGuORxkds",
+      "victors": [
+      {
+        "name": "larpinixon",
+        "link": "https://youtu.be/iWwGuORxkds"
+      },
+      {
+        "name": "Ash",
+        "link": "https://youtu.be/hXLNv8yJYiw?is=oFUwm-ezNNbooQyU"
+      },
+      {
+        "name": "Rekrar",
+        "link": "https://youtu.be/VAPRLvL9oGQ"
+      },
+      {
+        "name": "fmario64z",
+        "link": "https://youtu.be/vaRNMybAZYk"
+      },
+      {
+        "name": "Game By PS Computer",
+        "link": "https://www.youtube.com/watch?v=19ujFUzDZrM"
+      }
+    ]
+    },
   ]
   },
   {
