@@ -61,6 +61,10 @@
       {
         "name": "blue_shotgun",
         "link": "https://youtu.be/P2hBdXCNQ3g?si=ifhyPBtm_M62-XbP"
+      },
+      {
+        "name": "JohnDoesRandom",
+        "link": "https://youtu.be/nb3EUk467As?si=vRw2rtAswd757OlG"
       }
     ]
     }
@@ -119,7 +123,7 @@
     "name": "Sleeping God",
     "mode": "Fraud Mode",
     "notebooks": 1000,
-    "loops": 10,
+    "loops": 100,
     "tags": [
       "Endurance"
     ],
@@ -646,95 +650,6 @@
     ]
     }
   ]
-  },
-  {
-    "name": "HYPERDEATH",
-    "mode": null,
-    "notebooks": 243,
-    "loops": null,
-    "tags": [
-      "Hyperspeed",
-      "RNG"
-    ],
-    "creator": "Fixedone",
-    "verifier": "Chrshn",
-    "modLink": "https://gamebanana.com/mods/697932",
-    "videoUrl": "https://www.youtube.com/watch?v=Kd_v9-BgJzg",
-    "customThumbnail": "https://img.youtube.com/vi/3hBrkQld5-w/maxresdefault.jpg",
-    "victors": [
-      {
-        "name": "Chrshn",
-        "link": "https://www.youtube.com/watch?v=Kd_v9-BgJzg"
-      },
-      {
-        "name": "probablybin",
-        "link": "https://www.youtube.com/watch?v=rSK2vmLvxMw"
-      },
-      {
-        "name": "Nullscaper",
-        "link": "https://www.youtube.com/watch?v=8C0JB86Fjic"
-      },
-      {
-        "name": "Chronos",
-        "link": "https://www.youtube.com/watch?v=DARJ4Ownr5k"
-      },
-      {
-        "name": "BaldiMod VN",
-        "link": "https://www.youtube.com/watch?v=bRRhwwPaVYk"
-      },
-      {
-        "name": "larpinixon",
-        "link": "https://www.youtube.com/watch?v=rFQMKWOU7GY"
-      },
-      {
-        "name": "The_Q",
-        "link": "https://www.youtube.com/watch?v=uTTSWZuB088"
-      },
-      {
-        "name": "JohnDoesRandom",
-        "link": "https://www.youtube.com/watch?v=8j78G5rItyg"
-      },
-      {
-        "name": "blue shotgun",
-        "link": "https://www.youtube.com/watch?v=SaUBrtugB-Q"
-      },
-      {
-        "name": "Fixedone",
-        "link": "https://www.youtube.com/watch?v=3hBrkQld5-w"
-      },
-      {
-        "name": "ayro",
-        "link": "https://www.youtube.com/watch?v=tbiTF3jOd_k"
-      },
-      {
-        "name": "bruno",
-        "link": "https://www.youtube.com/watch?v=0D_sqHsPv-I"
-      },
-      {
-        "name": "Fanny Dianita",
-        "link": "https://www.youtube.com/watch?v=_nnwBC3_01Y"
-      },
-      {
-        "name": "mr.closet",
-        "link": "https://www.youtube.com/watch?v=BI2X2iJF8as"
-      },
-      {
-        "name": "corrupted",
-        "link": "https://youtu.be/zK2JYoYHbjk"
-      },
-      {
-        "name": "Xtremely",
-        "link": "https://youtu.be/DARJ4Ownr5k?si=kMMhXFIUUjG2mOzq"
-      },
-      {
-        "name": "Mikliff",
-        "link": "https://www.youtube.com/watch?v=6YNd0H3sCtU"
-      },
-      {
-        "name": "fmario64z",
-        "link": "https://www.youtube.com/watch?v=OTK2t9pQR_U"
-      }
-    ]
   },
   {
     "name": "HippopotoSupercalifPseudopseudoAntidisestablishIncompreFlocciHonorificaDeinstitutionDichloropsychoneuroSubderCryptoNanoBiodeXenoRamMagnani",
@@ -3514,6 +3429,95 @@
       {
         "name": "N2KO",
         "link": "https://www.youtube.com/watch?v=lZAKHuCMDL0"
+      }
+    ]
+  },
+  {
+    "name": "HYPERDEATH",
+    "mode": null,
+    "notebooks": 243,
+    "loops": null,
+    "tags": [
+      "Hyperspeed",
+      "RNG"
+    ],
+    "creator": "Fixedone",
+    "verifier": "Chrshn",
+    "modLink": "https://gamebanana.com/mods/697932",
+    "videoUrl": "https://www.youtube.com/watch?v=Kd_v9-BgJzg",
+    "customThumbnail": "https://img.youtube.com/vi/3hBrkQld5-w/maxresdefault.jpg",
+    "victors": [
+      {
+        "name": "Chrshn",
+        "link": "https://www.youtube.com/watch?v=Kd_v9-BgJzg"
+      },
+      {
+        "name": "probablybin",
+        "link": "https://www.youtube.com/watch?v=rSK2vmLvxMw"
+      },
+      {
+        "name": "Nullscaper",
+        "link": "https://www.youtube.com/watch?v=8C0JB86Fjic"
+      },
+      {
+        "name": "Chronos",
+        "link": "https://www.youtube.com/watch?v=DARJ4Ownr5k"
+      },
+      {
+        "name": "BaldiMod VN",
+        "link": "https://www.youtube.com/watch?v=bRRhwwPaVYk"
+      },
+      {
+        "name": "larpinixon",
+        "link": "https://www.youtube.com/watch?v=rFQMKWOU7GY"
+      },
+      {
+        "name": "The_Q",
+        "link": "https://www.youtube.com/watch?v=uTTSWZuB088"
+      },
+      {
+        "name": "JohnDoesRandom",
+        "link": "https://www.youtube.com/watch?v=8j78G5rItyg"
+      },
+      {
+        "name": "blue shotgun",
+        "link": "https://www.youtube.com/watch?v=SaUBrtugB-Q"
+      },
+      {
+        "name": "Fixedone",
+        "link": "https://www.youtube.com/watch?v=3hBrkQld5-w"
+      },
+      {
+        "name": "ayro",
+        "link": "https://www.youtube.com/watch?v=tbiTF3jOd_k"
+      },
+      {
+        "name": "bruno",
+        "link": "https://www.youtube.com/watch?v=0D_sqHsPv-I"
+      },
+      {
+        "name": "Fanny Dianita",
+        "link": "https://www.youtube.com/watch?v=_nnwBC3_01Y"
+      },
+      {
+        "name": "mr.closet",
+        "link": "https://www.youtube.com/watch?v=BI2X2iJF8as"
+      },
+      {
+        "name": "corrupted",
+        "link": "https://youtu.be/zK2JYoYHbjk"
+      },
+      {
+        "name": "Xtremely",
+        "link": "https://youtu.be/DARJ4Ownr5k?si=kMMhXFIUUjG2mOzq"
+      },
+      {
+        "name": "Mikliff",
+        "link": "https://www.youtube.com/watch?v=6YNd0H3sCtU"
+      },
+      {
+        "name": "fmario64z",
+        "link": "https://www.youtube.com/watch?v=OTK2t9pQR_U"
       }
     ]
   }
