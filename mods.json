@@ -2,8 +2,8 @@
   {
     "name": "28 ROUND 3",
     "mode": "Raig Mode",
-    "notebooks": 288,
-    "loops": 16,
+    "notebooks": 288 / 16,
+    "loops": 18,
     "tags": [
       "Ultraspeed",
       "RNG",
@@ -29,8 +29,8 @@
     {
       "label": "V28.8",
       "mode": "Buffed Version (v28.8)",
-	  "notebooks": 288,
-      "loops": 16,
+	  "notebooks": 288 / 16,
+      "loops": 18,
       "creator": "BMGperson",
       "verifier": "JohnDoesRandom",
       "videoUrl": "https://youtu.be/RzBERIxB9Gc?si=YS-QLA7AT3vyAXXl",
@@ -48,8 +48,8 @@
 	{
       "label": "V28.28",
       "mode": "Nerfed Version (v28.28)",
-	  "notebooks": 288,
-      "loops": 16,
+	  "notebooks": 288 / 16,
+      "loops": 18,
       "creator": "BMGperson",
       "verifier": "OP Duh",
       "videoUrl": "https://youtu.be/IdnUQtQ8nrQ",
@@ -123,7 +123,7 @@
     "name": "Sleeping God",
     "blacklisted": true,
     "mode": "Fraud Mode",
-    "notebooks": 1000,
+    "notebooks": 1000 / 10,
     "loops": 100,
     "tags": [
       "Endurance"
@@ -246,6 +246,10 @@
       {
         "name": "zodiumm",
         "link": "https://www.youtube.com/watch?v=_nXXUq2MJ-M"
+      }
+	  {
+        "name": "OP Duh",
+        "link": "https://www.youtube.com/watch?v=eoCiF_DfJxQ"
       }
     ]
   },
@@ -690,6 +694,10 @@
       {
         "name": "JohnDoesRandom",
         "link": "https://www.youtube.com/watch?v=aveCa5WeTqo&t=7s"
+      },
+      {
+        "name": "fmario64z",
+        "link": "https://www.youtube.com/watch?v=ijijdL_FHrE&t=8s&pp=0gcJCfMIAYcqIYzv"
       }
     ]
     },
@@ -2302,10 +2310,6 @@
       {
         "name": "Game By PS Computer",
         "link": "https://www.youtube.com/watch?v=bB6ITtSfVuA"
-      },
-      {
-        "name": "fmario64z",
-        "link": "https://www.youtube.com/watch?v=sDw2hbhMZBA"
       }
     ]
   },
@@ -3392,6 +3396,62 @@
         "link": "https://www.youtube.com/watch?v=s0I5hVCYnYA"
       }
     ]
+  },
+  {
+    "name": "CHROMASONIC",
+    "mode": "Easy Mode",
+    "notebooks": 55,
+    "loops": null,
+    "tags": [
+      "Hyperspeed"
+    ],
+    "creator": "randonguy738",
+    "verifier": "Rekrar",
+    "modLink": "https://gamebanana.com/mods/746305",
+    "videoUrl": "https://www.youtube.com/watch?v=92qzIdTdeJs",
+    "victors": [
+      {
+        "name": "Rekrar",
+        "link": "https://www.youtube.com/watch?v=92qzIdTdeJs"
+      },
+      {
+        "name": "Fanny Dianita",
+        "link": "https://www.youtube.com/watch?v=7zxMkDY2fOM"
+      },
+      {
+        "name": "JohnDoesRandom",
+        "link": "https://www.youtube.com/watch?v=bTR7UBosmhQ"
+      },
+      {
+        "name": "fmario64z",
+        "link": "https://www.youtube.com/watch?v=mYlg_7KkFM0"
+      },
+      {
+        "name": "2 Man 2 Carrying",
+        "link": "https://www.youtube.com/watch?v=eyH_i2uYEx0"
+      },
+      {
+        "name": "larpinixon",
+        "link": "https://www.youtube.com/watch?v=hnjQn-UeL4M&t=5s"
+      },
+      {
+        "name": "FuturePlayzYT",
+        "link": "https://youtu.be/0wEmc0rV_5w"
+      },
+      {
+        "name": "Randomtags",
+        "link": "https://www.youtube.com/watch?v=EP1fp1rFSgA"
+      },
+      {
+        "name": "corrupted",
+        "link": "https://youtu.be/VgDgiSlCq18"
+      },
+      {
+        "name": "mr.closet",
+        "link": "https://www.youtube.com/watch?v=7-UJQJX9L24"
+      }
+    ],
+    "customThumbnail": "https://images.gamebanana.com/img/ss/mods/6b0984c77635b.jpg"
   },
   {
     "name": "OsseocayniOsseocarniPneumonoulPseudopseuThyroparat",
