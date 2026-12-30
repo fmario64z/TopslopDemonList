@@ -521,29 +521,6 @@
   },
   {
     "name": "ULTRADEATH",
-    "mode": "Original Version (v1)",
-    "notebooks": 113,
-    "loops": null,
-    "tags": [
-      "Hyperspeed"
-    ],
-    "creator": "EVIL SPONG THE ARSON MAN",
-    "verifier": "evilcherry123123",
-    "modLink": "https://gamebanana.com/mods/740793",
-    "videoUrl": "https://www.youtube.com/watch?v=8zY6_CAynYs",
-    "victors": [
-      {
-        "name": "evilcherry123123",
-        "link": "https://www.youtube.com/watch?v=8zY6_CAynYs"
-      },
-      {
-        "name": "ayro",
-        "link": "https://www.youtube.com/watch?v=t3CjnLZ7BRk"
-      }
-    ]
-  },
-  {
-    "name": "ULTRADEATH",
     "mode": "PI Mode",
     "notebooks": 113,
     "loops": null,
@@ -563,17 +540,38 @@
   },
   {
     "name": "ULTRADEATH",
-    "mode": "Nerfed Version (v2)",
-    "notebooks": 113,
-    "loops": null,
-    "tags": [
-      "Hyperspeed"
-    ],
-    "creator": "EVIL SPONG THE ARSON MAN",
-    "verifier": "evilcherry123123",
+    "blacklisted": false,
+    "tags": ["Hyperspeed"],
     "modLink": "https://gamebanana.com/mods/740793",
-    "videoUrl": "https://www.youtube.com/watch?v=CpuDIe920rs",
-    "victors": [
+    "versions": [
+    {
+      "label": "V1.0",
+      "mode": "Original Version (v1.0)",
+	  "notebooks": 113,
+      "loops": null,
+      "creator": "EVIL SPONG THE ARSON MAN",
+      "verifier": "evilcherry123123",
+      "videoUrl": "https://www.youtube.com/watch?v=8zY6_CAynYs",
+      "victors": [
+      {
+        "name": "evilcherry123123",
+        "link": "https://www.youtube.com/watch?v=8zY6_CAynYs"
+      },
+      {
+        "name": "ayro",
+        "link": "https://www.youtube.com/watch?v=t3CjnLZ7BRk"
+      }
+    ]
+    },
+	{
+      "label": "V2.0",
+      "mode": "Nerfed Version (v2.0)",
+	  "notebooks": 113,
+      "loops": null,
+      "creator": "EVIL SPONG THE ARSON MAN",
+      "verifier": "evilcherry123123",
+      "videoUrl": "https://www.youtube.com/watch?v=CpuDIe920rs",
+      "victors": [
       {
         "name": "evilcherry123123",
         "link": "https://www.youtube.com/watch?v=CpuDIe920rs"
@@ -583,6 +581,8 @@
         "link": "https://www.youtube.com/watch?v=j-GoEQSltw8"
       }
     ]
+    }
+  ]
   },
   {
     "name": "HYPERDEATH",
@@ -2866,41 +2866,6 @@
       {
         "name": "Game By PS Computer",
         "link": "https://www.youtube.com/watch?v=F9Q-FG7PMCA"
-      }
-    ]
-  },
-  {
-    "name": "BUCKMINSTERFULLERENE",
-    "mode": "v1.3 Version",
-    "notebooks": 60,
-    "loops": null,
-    "tags": [
-      "Hyperspeed"
-    ],
-    "creator": "thytheethoe",
-    "verifier": null,
-    "modLink": "https://gamebanana.com/mods/678894",
-    "videoUrl": "https://youtu.be/iWwGuORxkds",
-    "victors": [
-      {
-        "name": "larpinixon",
-        "link": "https://youtu.be/iWwGuORxkds"
-      },
-      {
-        "name": "Ash",
-        "link": "https://youtu.be/hXLNv8yJYiw?is=oFUwm-ezNNbooQyU"
-      },
-      {
-        "name": "Rekrar",
-        "link": "https://youtu.be/VAPRLvL9oGQ"
-      },
-      {
-        "name": "fmario64z",
-        "link": "https://youtu.be/vaRNMybAZYk"
-      },
-      {
-        "name": "Game By PS Computer",
-        "link": "https://www.youtube.com/watch?v=19ujFUzDZrM"
       }
     ]
   },
