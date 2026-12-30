@@ -2084,7 +2084,7 @@
         "link": "https://www.youtube.com/watch?v=xiYLZncRymI"
       },
       {
-        "name": "Jose_gg35",
+        "name": "jose_ww1",
         "link": "https://youtu.be/o7OI8czdRmc?is=Gcg10gbyfz7MMlRZ"
       },
       {
@@ -2585,6 +2585,26 @@
       }
     ],
     "customThumbnail": "https://images.gamebanana.com/img/ss/mods/6b0984c77635b.jpg"
+  },
+  {
+    "name": "Titin (Superbuffed)",
+    "mode": "Story Mode",
+    "notebooks": 214,
+    "loops": null,
+    "tags": [
+      "Hyperspeed",
+	  "RNG"
+    ],
+    "creator": "Kazawski",
+    "verifier": "jose_ww1",
+    "modLink": "https://gamebanana.com/mods/761737",
+    "videoUrl": "https://www.youtube.com/watch?v=eZwis2u5LRE",
+    "victors": [
+      {
+        "name": "jose_ww1",
+        "link": "https://www.youtube.com/watch?v=eZwis2u5LRE"
+      }
+    ]
   },
   {
     "name": "Shatter the Twilight Reverie",
