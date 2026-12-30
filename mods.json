@@ -2565,7 +2565,7 @@
   {
     "name": "CHROMASONIC",
     "mode": "Normal Mode",
-    "notebooks": 55,
+    "notebooks": 655,
     "loops": null,
     "tags": [
       "Hyperspeed"
@@ -3286,6 +3286,25 @@
       {
         "name": "evilcherry123123",
         "link": "https://www.youtube.com/watch?v=SgjoDZ_plVI"
+      }
+    ]
+  },
+  {
+    "name": "FIXEDONE",
+    "mode": "Story Mode",
+    "notebooks": 14,
+    "loops": null,
+    "tags": [
+      "Hyperspeed"
+    ],
+    "creator": "Goobium",
+    "verifier": "Goobium",
+    "modLink": "https://www.mediafire.com/file/9xfq0yyw4zwrub5/Fixed+FIXEDONE.zip/file",
+    "videoUrl": "https://www.youtube.com/watch?v=bOziCxWxdtw",
+    "victors": [
+      {
+        "name": "Goobium",
+        "link": "https://www.youtube.com/watch?v=bOziCxWxdtw"
       }
     ]
   },
