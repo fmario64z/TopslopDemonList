@@ -151,6 +151,27 @@
     ]
   },
   {
+    "name": "Johnaldi (aka JohnDoesRandomStuffaldi)",
+    "mode": "Triple Mode",
+    "notebooks": "35",
+    "loops": null,
+    "tags": [
+      "Hyperspeed",
+      "Endurance",
+	  "Trouble"
+    ],
+    "creator": "fmario64z",
+    "verifier": "Chrshn",
+    "modLink": "https://gamebanana.com/mods/738247",
+    "videoUrl": "https://youtu.be/QWZ_DpEUqGw?si=u9n_Yz47ZnQ6_gJS",
+    "victors": [
+      {
+        "name": "Chrshn",
+        "link": "https://youtu.be/QWZ_DpEUqGw?si=u9n_Yz47ZnQ6_gJS"
+      }
+    ]
+  },
+  {
     "name": "28 ROUND 2",
     "mode": null,
     "notebooks": 28,
@@ -280,6 +301,26 @@
     "victors": [
       {
         "name": "None"
+      }
+    ]
+  },
+  {
+    "name": "Johnaldi (aka JohnDoesRandomStuffaldi)",
+    "mode": "Story Mode",
+    "notebooks": "35",
+    "loops": null,
+    "tags": [
+      "Hyperspeed",
+      "Endurance"
+    ],
+    "creator": "fmario64z",
+    "verifier": "fmario64z",
+    "modLink": "https://gamebanana.com/mods/738247",
+    "videoUrl": "https://youtu.be/X4sJrRFtshM",
+    "victors": [
+      {
+        "name": "fmario64z",
+        "link": "https://youtu.be/X4sJrRFtshM"
       }
     ]
   },
