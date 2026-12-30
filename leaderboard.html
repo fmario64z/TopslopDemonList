@@ -584,48 +584,70 @@
     }
 
     function buildLeaderboard(levelsData) {
-      const playerMap = new Map();
+  const playerMap = new Map();
 
-      // Remove blacklisted mods first, then re-rank the survivors 1..N so no
-      // ranks are skipped and the top mod is always worth the full 1000 pts.
-      const countedLevels = levelsData
-        .filter(level => !level.blacklisted)
-        .map((level, idx) => ({ level, rank: idx + 1 }));
-
-      totalMods = countedLevels.length;
-
-      countedLevels.forEach(({ level, rank }) => {
-        const pts = pointsForRank(rank);
-
-        (level.victors || []).forEach(victor => {
-          if (!playerMap.has(victor.name)) {
-            playerMap.set(victor.name, {
-              name: victor.name,
-              completedLevels: [],
-              totalPoints: 0
-            });
-          }
-          const player = playerMap.get(victor.name);
-
-          // Avoid double-counting the same level for the same player
-          if (!player.completedLevels.find(l => l.rank === rank)) {
-            player.completedLevels.push({
-              rank,
-              name: level.name,
-              mode: level.mode,
-              runLink: victor.link
-            });
-            player.totalPoints += pts;
-          }
+  // Expand versioned mods into individual countable entries (skipping blacklisted mods).
+  const entries = [];
+  levelsData
+    .filter(level => !level.blacklisted)
+    .forEach((level, modIdx) => {
+      if (Array.isArray(level.versions) && level.versions.length > 0) {
+        level.versions.forEach((ver, verIdx) => {
+          entries.push({
+            id: `${modIdx}:v${verIdx}`,
+            name: level.name,
+            mode: ver.mode || ver.label || level.mode || null,
+            label: ver.label || null,
+            victors: ver.victors || []
+          });
         });
-      });
+      } else {
+        entries.push({
+          id: `${modIdx}`,
+          name: level.name,
+          mode: level.mode || null,
+          label: null,
+          victors: level.victors || []
+        });
+      }
+    });
 
-      players = Array.from(playerMap.values());
-      players.sort((a, b) => {
-        if (b.totalPoints !== a.totalPoints) return b.totalPoints - a.totalPoints;
-        return b.completedLevels.length - a.completedLevels.length;
-      });
-    }
+  const countedLevels = entries.map((entry, idx) => ({ entry, rank: idx + 1 }));
+  totalMods = countedLevels.length;
+
+  countedLevels.forEach(({ entry, rank }) => {
+    const pts = pointsForRank(rank);
+
+    entry.victors.forEach(victor => {
+      if (!playerMap.has(victor.name)) {
+        playerMap.set(victor.name, {
+          name: victor.name,
+          completedLevels: [],
+          totalPoints: 0
+        });
+      }
+      const player = playerMap.get(victor.name);
+
+      if (!player.completedLevels.find(l => l.id === entry.id)) {
+        const modeText = [entry.label, entry.mode].filter(Boolean).join(' — ');
+        player.completedLevels.push({
+          id: entry.id,
+          rank,
+          name: entry.name,
+          mode: modeText || null,
+          runLink: victor.link
+        });
+        player.totalPoints += pts;
+      }
+    });
+  });
+
+  players = Array.from(playerMap.values());
+  players.sort((a, b) => {
+    if (b.totalPoints !== a.totalPoints) return b.totalPoints - a.totalPoints;
+    return b.completedLevels.length - a.completedLevels.length;
+  });
+}
 
     // Builds the HTML for one player's expanded details panel body.
     function buildDetailsPanelHtml(player) {
