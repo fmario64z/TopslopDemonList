@@ -1212,6 +1212,40 @@
     ]
   },
   {
+    "name": "TREE(67)",
+    "mode": "Story Mode",
+    "notebooks": 167,
+    "loops": null,
+    "tags": [],
+    "creator": "SR_41",
+    "verifier": "JohnDoesRandom",
+    "modLink": "https://gamebanana.com/mods/732106",
+    "videoUrl": "https://youtu.be/2xKIp-80JXo",
+    "victors": [
+      {
+        "name": "JohnDoesRandom",
+        "link": "https://youtu.be/2xKIp-80JXo"
+      }
+    ]
+  },
+  {
+    "name": "TREE(67)",
+    "mode": "Cubed Mode",
+    "notebooks": 200,
+    "loops": null,
+    "tags": [],
+    "creator": "SR_41",
+    "verifier": "JohnDoesRandom",
+    "modLink": "https://gamebanana.com/mods/732106",
+    "videoUrl": "https://youtu.be/2xKIp-80JXo",
+    "victors": [
+      {
+        "name": "JohnDoesRandom",
+        "link": "https://youtu.be/2xKIp-80JXo"
+      }
+    ]
+  },
+  {
     "name": "3^(36-9)",
     "mode": "7 cubed 532 mode",
     "notebooks": 130,
