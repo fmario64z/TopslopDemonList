@@ -2563,6 +2563,30 @@
     ]
   },
   {
+    "name": "CHROMASONIC",
+    "mode": "Normal Mode",
+    "notebooks": 55,
+    "loops": null,
+    "tags": [
+      "Hyperspeed"
+    ],
+    "creator": "randonguy738",
+    "verifier": "JohnDoesRandom",
+    "modLink": "https://gamebanana.com/mods/746305",
+    "videoUrl": "https://www.youtube.com/watch?v=bTR7UBosmhQ",
+    "victors": [
+      {
+        "name": "JohnDoesRandom",
+        "link": "https://www.youtube.com/watch?v=bTR7UBosmhQ"
+      },
+      {
+        "name": "AverageBaldiFan",
+        "link": "https://www.youtube.com/watch?v=KxfMjtnQo3c"
+      }
+    ],
+    "customThumbnail": "https://images.gamebanana.com/img/ss/mods/6b0984c77635b.jpg"
+  },
+  {
     "name": "Shatter the Twilight Reverie",
     "mode": "Hard Mode",
     "notebooks": 12,
@@ -3461,6 +3485,10 @@
       {
         "name": "mr.closet",
         "link": "https://www.youtube.com/watch?v=7-UJQJX9L24"
+      },
+      {
+        "name": "AverageBaldiFan",
+        "link": "https://www.youtube.com/watch?v=czW0lkMaGZc"
       }
     ],
     "customThumbnail": "https://images.gamebanana.com/img/ss/mods/6b0984c77635b.jpg"
