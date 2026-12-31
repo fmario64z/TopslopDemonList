@@ -1761,6 +1761,52 @@
     ]
   },
   {
+  "name": "UNITED NATIONS ROUND 2",
+  "blacklisted": false,
+  "tags": ["Hyperspeed"],
+  "modLink": "https://gamebanana.com/mods/735782",
+  "versions": [
+    {
+      "label": "Extreme Mode",
+      "mode": "Extreme Mode",
+	  "notebooks": "252",
+      "loops": null,
+      "creator": "BMGperson",
+      "verifier": "JohnDoesRandom",
+      "videoUrl": "https://www.youtube.com/watch?v=JphO7fHy9fc",
+      "victors": [
+      {
+        "name": "JohnDoesRandom",
+        "link": "https://www.youtube.com/watch?v=JphO7fHy9fc"
+      }
+    ]
+    },
+	{
+      "label": "Hard Mode",
+      "mode": "Hard Mode",
+	  "notebooks": "252",
+      "loops": null,
+      "creator": "AlexTheLarper",
+      "verifier": "Chronos",
+      "videoUrl": "https://www.youtube.com/watch?v=AV3AKtFZMPE&t=28s",
+      "victors": [
+      {
+        "name": "Chronos",
+        "link": "https://www.youtube.com/watch?v=AV3AKtFZMPE&t=28s"
+      },
+      {
+        "name": "JohnDoesRandom",
+        "link": "https://www.youtube.com/watch?v=JphO7fHy9fc"
+      },
+      {
+        "name": "Randomtags",
+        "link": "https://www.youtube.com/watch?v=e9Rul4pKomU"
+      }
+    ]
+    }
+  ]
+  },
+  {
     "name": "TREE(67)",
     "mode": "Cubed Mode",
     "notebooks": 200,
