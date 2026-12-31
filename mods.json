@@ -2544,7 +2544,7 @@
   },
   {
     "name": "THREE TETRATION",
-    "mode": null,
+    "mode": "Story Mode",
     "notebooks": 11207,
     "loops": null,
     "tags": [
@@ -2561,6 +2561,10 @@
         "link": "https://www.youtube.com/watch?v=rCPkgH_VzKY"
       },
       {
+        "name": "OP Duh",
+        "link": "https://www.youtube.com/watch?v=8JSVCVDtWv0&t=58s"
+      },
+      {
         "name": "Fanny Dianita",
         "link": "https://www.youtube.com/watch?v=dF06i3uH3pQ"
       },
@@ -2571,10 +2575,30 @@
       {
         "name": "bruno",
         "link": "https://www.youtube.com/watch?v=JdjjDFeZzQU"
-      },
+      }
+    ]
+  },
+  {
+    "name": "THREE TETRATION",
+    "mode": "33 Mode",
+    "notebooks": 11207,
+    "loops": null,
+    "tags": [
+      "Hyperspeed"
+    ],
+    "creator": "Jacobrulz",
+    "verifier": "OP Duh",
+    "modLink": "https://gamebanana.com/mods/728807",
+    "videoUrl": "https://www.youtube.com/watch?v=rCPkgH_VzKY",
+    "customThumbnail": "https://img.youtube.com/vi/rCPkgH_VzKY/mqdefault.jpg",
+    "victors": [
       {
         "name": "OP Duh",
-        "link": "https://youtu.be/8JSVCVDtWv0"
+        "link": "https://www.youtube.com/watch?v=8JSVCVDtWv0&t=58s"
+      },
+      {
+        "name": "JohnDoesRandom",
+        "link": "https://youtu.be/wl1WOLKqvmU"
       }
     ]
   },
