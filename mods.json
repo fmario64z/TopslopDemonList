@@ -2704,19 +2704,39 @@
     "customThumbnail": "https://images.gamebanana.com/img/ss/mods/6b0984c77635b.jpg"
   },
   {
-    "name": "Titin (Superbuffed)",
-    "mode": "Story Mode",
-    "notebooks": 214,
-    "loops": null,
-    "tags": [
-      "Hyperspeed",
-	  "RNG"
-    ],
-    "creator": "Kazawski",
-    "verifier": "jose_ww1",
-    "modLink": "https://gamebanana.com/mods/761737",
-    "videoUrl": "https://www.youtube.com/watch?v=eZwis2u5LRE",
-    "victors": [
+  "name": "Titin (Superbuffed)",
+  "blacklisted": false,
+  "tags": ["Hyperspeed", "RNG"],
+  "modLink": "https://gamebanana.com/mods/761737",
+  "versions": [
+    {
+      "label": "Cubed Mode",
+      "mode": "Cubed Mode",
+	  "notebooks": "214",
+      "loops": null,
+      "creator": "Kazawski",
+      "verifier": "OP Duh",
+      "videoUrl": "https://www.youtube.com/watch?v=vJupj2qLSaA&t=91s",
+      "victors": [
+      {
+        "name": "OP Duh",
+        "link": "https://www.youtube.com/watch?v=vJupj2qLSaA&t=91s"
+      },
+      {
+        "name": "larpinixon",
+        "link": "https://www.youtube.com/watch?v=GTGEOP-JhzA"
+      }
+    ]
+    },
+	{
+      "label": "Story Mode",
+      "mode": "Story Mode",
+	  "notebooks": "214",
+      "loops": null,
+      "creator": "Kazawski",
+      "verifier": "jose_ww1",
+      "videoUrl": "https://www.youtube.com/watch?v=eZwis2u5LRE",
+      "victors": [
       {
         "name": "jose_ww1",
         "link": "https://www.youtube.com/watch?v=eZwis2u5LRE"
@@ -2726,6 +2746,8 @@
         "link": "https://youtu.be/LBNcH-_zWvA"
       }
     ]
+    }
+  ]
   },
   {
     "name": "Shatter the Twilight Reverie",
@@ -2957,6 +2979,10 @@
       {
         "name": "mr.closet",
         "link": "https://www.youtube.com/watch?v=jCx6CzBQgwQ"
+      },
+      {
+        "name": "Nooby124",
+        "link": "https://youtu.be/8CEVYh9NlKs?si=zvGxW4My0dtysFZu"
       }
     ]
   },
