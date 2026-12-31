@@ -1590,6 +1590,26 @@
     ]
   },
   {
+    "name": "MEGOTETREP",
+    "mode": null,
+    "notebooks": "1102",
+    "loops": null,
+    "tags": [
+      "Hyperspeed",
+	  "RNG"
+    ],
+    "creator": "bambifantrackguy",
+    "verifier": "evilcherry123123",
+    "modLink": "https://gamebanana.com/mods/758981",
+    "videoUrl": "https://youtu.be/CDnU5X-5k9k?si=kpE-8MS6DSQm2xOC",
+    "victors": [
+      {
+        "name": "evilcherry123123",
+        "link": "https://youtu.be/CDnU5X-5k9k?si=kpE-8MS6DSQm2xOC"
+      }
+    ]
+  },
+  {
     "name": "Coperhagen",
     "mode": "Double Mode",
     "notebooks": "3080 / 440",
