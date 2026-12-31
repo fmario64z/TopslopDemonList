@@ -1,30 +1,5 @@
 [
   {
-    "name": "28 ROUND 3",
-    "mode": "Raig Mode",
-    "notebooks": "288 / 16",
-    "loops": 18,
-    "tags": [
-      "Ultraspeed",
-      "RNG",
-      "Endurance"
-    ],
-    "creator": "BMGperson",
-    "verifier": "JohnDoesRandom",
-    "modLink": "https://gamebanana.com/mods/744228",
-    "videoUrl": "https://www.youtube.com/watch?v=VmEDF9QjJdU&pp=0gcJCfMIAYcqIYzv",
-    "victors": [
-      {
-        "name": "JohnDoesRandom",
-        "link": "https://www.youtube.com/watch?v=VmEDF9QjJdU&pp=0gcJCfMIAYcqIYzv"
-      },
-      {
-        "name": "mr.closet",
-        "link": "https://www.youtube.com/watch?v=Kd5EVK2xJVI"
-      }
-    ]
-  },
-  {
   "name": "28 ROUND 3",
   "blacklisted": false,
   "tags": ["Hyperspeed", "RNG", "Endurance"],
@@ -190,6 +165,35 @@
       {
         "name": "Chrshn",
         "link": "https://youtu.be/QWZ_DpEUqGw?si=u9n_Yz47ZnQ6_gJS"
+      }
+    ]
+  },
+  {
+    "name": "28 ROUND 3",
+    "mode": "Raig Mode",
+    "notebooks": "288 / 16",
+    "loops": 18,
+    "tags": [
+      "Ultraspeed",
+      "RNG",
+      "Endurance"
+    ],
+    "creator": "BMGperson",
+    "verifier": "JohnDoesRandom",
+    "modLink": "https://gamebanana.com/mods/744228",
+    "videoUrl": "https://www.youtube.com/watch?v=VmEDF9QjJdU&pp=0gcJCfMIAYcqIYzv",
+    "victors": [
+      {
+        "name": "JohnDoesRandom",
+        "link": "https://www.youtube.com/watch?v=VmEDF9QjJdU&pp=0gcJCfMIAYcqIYzv"
+      },
+      {
+        "name": "mr.closet",
+        "link": "https://www.youtube.com/watch?v=Kd5EVK2xJVI"
+      },
+      {
+        "name": "Chrshn",
+        "link": "not out yet"
       }
     ]
   },
