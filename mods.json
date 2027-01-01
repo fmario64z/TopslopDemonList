@@ -4222,9 +4222,10 @@
     ]
   },
   {
-    "name": "532 cubed extend 99X9",
+    "name": "fack your game brathar",
     "mode": null,
     "notebooks": 7,
+	"blacklisted": true,
     "loops": null,
     "tags": [
       "Hyperspeed"
