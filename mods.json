@@ -4172,6 +4172,7 @@
     "name": "47 cubs extract 67+41",
     "mode": "Normal Mode",
     "notebooks": 7,
+	"blacklisted": true,
     "loops": null,
     "tags": [
       "Hyperspeed"
