@@ -286,6 +286,10 @@
 	  {
         "name": "Chrshn",
         "link": "https://youtu.be/nTXY5p8KVhM?si=XZ2T6Qk8SI8kbcZ6"
+      },
+	  {
+        "name": "corrupted",
+        "link": "https://www.youtube.com/watch?v=MiAav-lPPJU"
       }
     ]
   },
@@ -339,6 +343,10 @@
       {
         "name": "judgement c",
         "link": "https://www.youtube.com/watch?v=oDPguZLIeuQ"
+      },
+      {
+        "name": "kokosekko",
+        "link": "https://www.youtube.com/watch?v=51uHv1vKOxs"
       }
     ]
   },
@@ -398,7 +406,7 @@
   {
     "name": "Floccinaucinihilipilificatiophobia",
     "mode": null,
-    "notebooks": 777,
+    "notebooks": "777 / 7",
     "loops": 111,
     "tags": [
       "Endurance",
@@ -467,6 +475,7 @@
   },
   {
     "name": "Coperhagen",
+    "blacklisted": true,
     "mode": "Quintuple Copper",
     "notebooks": "3080 / 440",
     "loops": 7,
@@ -1132,6 +1141,7 @@
   {
     "name": "Coperhagen",
     "mode": "Triple Mode",
+    "blacklisted": true,
     "notebooks": "3080 / 440",
     "loops": 7,
     "tags": [
@@ -1736,6 +1746,7 @@
   {
     "name": "Coperhagen",
     "mode": "Double Mode",
+    "blacklisted": true,
     "notebooks": "3080 / 440",
     "loops": 7,
     "tags": [
@@ -1817,6 +1828,10 @@
       {
         "name": "Bykeshik montir",
         "link": "https://www.youtube.com/watch?v=5ooPPP55Bls"
+      },
+      {
+        "name": "Bykeshik montir",
+        "link": "https://www.youtube.com/watch?v=tr_XwIBU0e8"
       }
     ]
   },
@@ -1976,6 +1991,10 @@
       {
         "name": "JohnDoesRandom",
         "link": "https://youtu.be/-aezNQb-vZg?si=HRNGlheaMukUOQw7"
+      },
+      {
+        "name": "fmario64z",
+        "link": "https://www.youtube.com/watch?v=qiECGJKQ3LQ"
       }
     ]
   },
@@ -2918,6 +2937,10 @@
       {
         "name": "OP Duh",
         "link": "https://www.youtube.com/watch?v=J7B1cHEXwnU"
+      },
+      {
+        "name": "mr.closet",
+        "link": "https://www.youtube.com/watch?v=jcX5rTVxt1M"
       }
     ]
     }
@@ -4138,6 +4161,10 @@
       {
         "name": "zodiumm",
         "link": "https://youtu.be/tKDVe3gsj_A?is=164rvsWbXKZiQnmB"
+      },
+      {
+        "name": "Nooby124",
+        "link": "https://www.youtube.com/watch?v=ntbI07NeoJ4"
       }
     ]
   },
