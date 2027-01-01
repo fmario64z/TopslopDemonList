@@ -360,7 +360,7 @@
   {
     "name": "OsseocayniOsseocarniPneumonoulPseudopseuThyroparat",
     "mode": "MultiBaldi",
-    "blacklisted": true,
+    "blacklisted": false,
     "notebooks": null,
     "loops": null,
     "tags": [
@@ -369,12 +369,13 @@
       "Notebooks (100+)"
     ],
     "creator": "random number lover",
-    "verifier": null,
+    "verifier": "kokosekko",
     "modLink": "https://gamebanana.com/mods/739677",
-    "videoUrl": null,
+    "videoUrl": "https://www.youtube.com/watch?v=G3bW5cLQFC8",
     "victors": [
       {
-        "name": "None"
+        "name": "kokosekko",
+		"link": "https://www.youtube.com/watch?v=G3bW5cLQFC8" 
       }
     ]
   },
@@ -1488,6 +1489,7 @@
     "mode": null,
     "notebooks": 1600,
     "loops": null,
+	"blacklisted": true,
     "tags": [
       "Hyperspeed",
       "RNG",
