@@ -871,7 +871,8 @@
     "loops": null,
     "tags": [
       "Hyperspeed",
-      "RNG"
+      "RNG",
+	  "Notebooks (100+)"
     ],
     "creator": "Fixedone",
     "verifier": "Chrshn",
@@ -963,7 +964,8 @@
     "notebooks": 107,
     "loops": null,
     "tags": [
-      "Hyperspeed"
+      "Hyperspeed",
+	  "Notebooks (100+)"
     ],
     "creator": "TheGamingDeer",
     "verifier": "ivan.speedruns",
@@ -1047,7 +1049,8 @@
     "notebooks": null,
     "loops": null,
     "tags": [
-      "Hyperspeed"
+      "Hyperspeed",
+	  "Notebooks (100+)"
     ],
     "creator": "random number lover",
     "verifier": "OP Duh",
@@ -1086,7 +1089,8 @@
     "notebooks": null,
     "loops": null,
     "tags": [
-      "Hyperspeed"
+      "Hyperspeed",
+	  "Notebooks (100+)"
     ],
     "creator": "random number lover",
     "verifier": "OP Duh",
@@ -1121,7 +1125,8 @@
     "notebooks": 100000,
     "loops": null,
     "tags": [
-      "Hyperspeed"
+      "Hyperspeed",
+	  "Notebooks (100+)"
     ],
     "creator": "random number lover",
     "verifier": "JohnDoesRandom",
@@ -1166,7 +1171,8 @@
     "loops": 7,
     "tags": [
       "Hyperspeed",
-	  "Trouble"
+	  "Trouble",
+	  "Notebooks (100+)"
     ],
     "creator": "Isnormalv",
     "verifier": "OP Duh",
@@ -1252,7 +1258,8 @@
     "notebooks": 7,
     "loops": null,
     "tags": [
-      "Ultraspeed"
+      "Ultraspeed",
+	  "Notebooks (100+)"
     ],
     "creator": "blueBlueYellowXD",
     "verifier": "Fixedone",
@@ -1343,7 +1350,8 @@
     "notebooks": 3450,
     "loops": null,
     "tags": [
-      "Hyperspeed"
+      "Hyperspeed",
+	  "Notebooks (100+)"
     ],
     "creator": "blueBlueYellowXD",
     "verifier": "OP Duh",
@@ -1414,7 +1422,8 @@
     "notebooks": 500,
     "loops": null,
     "tags": [
-      "Hyperspeed"
+      "Hyperspeed",
+	  "Notebooks (100+)"
     ],
     "creator": "choripan1230",
     "verifier": "larpinixon",
@@ -1464,13 +1473,34 @@
     ]
   },
   {
+    "name": "PneumonoChargoggagogPseudo (First Version)",
+    "mode": null,
+    "notebooks": 1600,
+    "loops": null,
+    "tags": [
+      "Hyperspeed",
+      "RNG",
+	  "Notebooks (100+)"
+    ],
+    "creator": "tylermyler",
+    "verifier": "Ash",
+    "modLink": "https://gamebanana.com/mods/765121",
+    "videoUrl": "https://www.youtube.com/watch?v=pqS_evSyi4o",
+    "victors": [
+      {
+        "name": "Ash",
+        "link": "https://www.youtube.com/watch?v=pqS_evSyi4o"
+      }
+    ]
+  },
+  {
     "name": "aidsufynaioucdyasodpumcoaiysducmasyduopdsayoppdiaydoiuyfasduicyascndpuyasdpocuyasodciuya",
     "mode": null,
     "notebooks": 100,
     "loops": null,
     "tags": [
       "Hyperspeed",
-      "Layout"
+	  "Notebooks (100+)"
     ],
     "creator": "Goobium",
     "verifier": "Chronos",
@@ -1518,7 +1548,8 @@
     "loops": null,
     "tags": [
       "Hyperspeed",
-      "Trouble"
+      "Trouble",
+	  "Notebooks (100+)"
     ],
     "creator": "square root of pi",
     "verifier": "zodiumm",
@@ -1694,7 +1725,8 @@
     "loops": null,
     "tags": [
       "Ultraspeed",
-      "Endurance"
+      "Endurance",
+	  "Notebooks (100+)"
     ],
     "creator": "AverageBaldiFan",
     "verifier": "4p13x",
@@ -1714,7 +1746,8 @@
     "loops": null,
     "tags": [
       "Ultraspeed",
-      "Endurance"
+      "Endurance",
+	  "Notebooks (100+)"
     ],
     "creator": "AverageBaldiFan",
     "verifier": "4p13x",
@@ -1738,7 +1771,8 @@
     "loops": null,
     "tags": [
       "Hyperspeed",
-      "Endurance"
+      "Endurance",
+	  "Notebooks (100+)"
     ],
     "creator": "AverageBaldiFan",
     "verifier": "4p13x",
@@ -1758,11 +1792,12 @@
   {
     "name": "MEGOTETREP",
     "mode": null,
-    "notebooks": "1102",
+    "notebooks": 1102,
     "loops": null,
     "tags": [
       "Hyperspeed",
-	  "RNG"
+	  "RNG",
+	  "Notebooks (100+)"
     ],
     "creator": "bambifantrackguy",
     "verifier": "evilcherry123123",
@@ -1787,7 +1822,8 @@
     "loops": 7,
     "tags": [
       "Hyperspeed",
-	  "Trouble"
+	  "Trouble",
+	  "Notebooks (100+)"
     ],
     "creator": "Isnormalv",
     "verifier": "OP Duh",
@@ -1807,10 +1843,11 @@
   {
     "name": "OsseocayniOsseocarniPneumonoulPseudopseuThyroparat",
     "mode": "EZ Mode",
-    "notebooks": null,
+    "notebooks": 10000,
     "loops": null,
     "tags": [
-      "Hyperspeed"
+      "Hyperspeed",
+	  "Notebooks (100+)"
     ],
     "creator": "random number lover",
     "verifier": null,
@@ -1874,7 +1911,7 @@
   {
   "name": "UNITED NATIONS ROUND 2",
   "blacklisted": false,
-  "tags": ["Hyperspeed"],
+  "tags": ["Hyperspeed", "Notebooks (100+)"],
   "modLink": "https://gamebanana.com/mods/735782",
   "versions": [
     {
@@ -1923,7 +1960,8 @@
     "notebooks": 200,
     "loops": null,
     "tags": [
-		"Hyperspeed"
+		"Hyperspeed",
+	  "Notebooks (100+)"
 	],
     "creator": "SR_41",
     "verifier": "JohnDoesRandom",
@@ -1974,7 +2012,8 @@
     "notebooks": 167,
     "loops": null,
     "tags": [
-		"Hyperspeed"
+		"Hyperspeed",
+	  "Notebooks (100+)"
 	],
     "creator": "SR_41",
     "verifier": "JohnDoesRandom",
@@ -2021,7 +2060,8 @@
     "notebooks": 100,
     "loops": null,
     "tags": [
-      "Hyperspeed"
+      "Hyperspeed",
+	  "Notebooks (100+)"
     ],
     "creator": "Goobium",
     "verifier": "Aurii",
@@ -2056,7 +2096,8 @@
     "notebooks": 1000,
     "loops": null,
     "tags": [
-      "RNG"
+      "RNG",
+	  "Notebooks (100+)"
     ],
     "creator": "random number lover",
     "verifier": "OP Duh",
@@ -2219,7 +2260,8 @@
     "notebooks": 200,
     "loops": null,
     "tags": [
-      "Hyperspeed"
+      "Hyperspeed",
+	  "Notebooks (100+)"
     ],
     "creator": "square root of pi",
     "verifier": "OP Duh",
@@ -2278,7 +2320,8 @@
     "notebooks": 200,
     "loops": null,
     "tags": [
-      "Hyperspeed"
+      "Hyperspeed",
+	  "Notebooks (100+)"
     ],
     "creator": "square root of pi",
     "verifier": "OP Duh",
@@ -2361,7 +2404,8 @@
     "notebooks": 130,
     "loops": null,
     "tags": [
-      "Hyperspeed"
+      "Hyperspeed",
+	  "Notebooks (100+)"
     ],
     "creator": "square root of pi",
     "verifier": "OP Duh",
@@ -2488,7 +2532,8 @@
     "notebooks": 388,
     "loops": null,
     "tags": [
-      "Hyperspeed"
+      "Hyperspeed",
+	  "Notebooks (100+)"
     ],
     "creator": "Jose_gg35",
     "verifier": "JohnDoesRandom",
@@ -2555,7 +2600,8 @@
     "notebooks": 388,
     "loops": null,
     "tags": [
-      "Hyperspeed"
+      "Hyperspeed",
+	  "Notebooks (100+)"
     ],
     "creator": "Jose_gg35",
     "verifier": "JohnDoesRandom",
@@ -2611,10 +2657,11 @@
   {
     "name": "bAldi",
     "mode": "V0.0003",
-    "notebooks": null,
+    "notebooks": 250,
     "loops": null,
     "tags": [
-      "Hyperspeed"
+      "Hyperspeed",
+	  "Notebooks (100+)"
     ],
     "creator": null,
     "verifier": "fmario64z",
@@ -2637,7 +2684,8 @@
     "notebooks": 177,
     "loops": null,
     "tags": [
-      "Ultraspeed"
+      "Ultraspeed",
+	  "Notebooks (100+)"
     ],
     "creator": "blueBlueYellowXD",
     "verifier": "Fixedone",
@@ -2724,7 +2772,8 @@
     "notebooks": 333,
     "loops": null,
     "tags": [
-      "Hyperspeed"
+      "Hyperspeed",
+	  "Notebooks (100+)"
     ],
     "creator": "AidanGames",
     "verifier": "OP Duh",
@@ -2803,7 +2852,8 @@
     "notebooks": 289,
     "loops": null,
     "tags": [
-      "Hyperspeed"
+      "Hyperspeed",
+	  "Notebooks (100+)"
     ],
     "creator": "GameByPSComputer",
     "verifier": "OP Duh",
@@ -2870,7 +2920,8 @@
     "notebooks": 11207,
     "loops": null,
     "tags": [
-      "Hyperspeed"
+      "Hyperspeed",
+	  "Notebooks (100+)"
     ],
     "creator": "Jacobrulz",
     "verifier": "JohnDoesRandom",
@@ -2910,7 +2961,8 @@
     "notebooks": 11207,
     "loops": null,
     "tags": [
-      "Hyperspeed"
+      "Hyperspeed",
+	  "Notebooks (100+)"
     ],
     "creator": "Jacobrulz",
     "verifier": "OP Duh",
@@ -2938,7 +2990,8 @@
     "notebooks": 655,
     "loops": null,
     "tags": [
-      "Hyperspeed"
+      "Hyperspeed",
+	  "Notebooks (100+)"
     ],
     "creator": "randonguy738",
     "verifier": "JohnDoesRandom",
@@ -2959,7 +3012,7 @@
   {
   "name": "Titin (Superbuffed)",
   "blacklisted": false,
-  "tags": ["Hyperspeed", "RNG"],
+  "tags": ["Hyperspeed", "RNG", "Notebooks (100+)"],
   "modLink": "https://gamebanana.com/mods/761737",
   "versions": [
     {
@@ -3148,6 +3201,10 @@
       {
         "name": "mr.closet",
         "link": "https://www.youtube.com/watch?v=o_M2ht68KeU"
+      },
+      {
+        "name": "FuturePlayzYT",
+        "link": "https://www.youtube.com/watch?v=PDS107O0U1s"
       }
     ]
   },
@@ -3231,6 +3288,10 @@
       {
         "name": "Randomtags",
         "link": "https://youtu.be/7TAhgSEXfwQ?si=fwUgNjYqPwnl0oX5"
+      },
+      {
+        "name": "FuturePlayzYT",
+        "link": "https://www.youtube.com/watch?v=PDS107O0U1s"
       }
     ]
   },
@@ -3318,6 +3379,10 @@
       {
         "name": "Nooby124",
         "link": "https://youtu.be/8CEVYh9NlKs?si=zvGxW4My0dtysFZu"
+      },
+      {
+        "name": "FuturePlayzYT",
+        "link": "https://www.youtube.com/watch?v=PDS107O0U1s"
       }
     ]
   },
@@ -3813,7 +3878,8 @@
     "notebooks": 195,
     "loops": null,
     "tags": [
-      "Hyperspeed"
+      "Hyperspeed",
+	  "Notebooks (100+)"
     ],
     "creator": "randonguy738",
     "verifier": "TangentTriangle",
@@ -3976,7 +4042,8 @@
     "notebooks": 107,
     "loops": null,
     "tags": [
-      "Hyperspeed"
+      "Hyperspeed",
+	  "Notebooks (100+)"
     ],
     "creator": "ExenXV",
     "verifier": "The_Q",
