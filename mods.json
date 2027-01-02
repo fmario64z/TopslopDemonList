@@ -183,6 +183,28 @@
     ]
   },
   {
+    "name": "ULTRADEATH",
+    "mode": "Quadruple Mode",
+    "notebooks": "113",
+    "loops": null,
+    "tags": [
+      "Ultraspeed",
+	  "Hyperspeed",
+      "RNG",
+	  "Trouble"
+    ],
+    "creator": "EVIL SPONG THE ARSON MAN",
+    "verifier": "fmario64z",
+    "modLink": "https://gamebanana.com/mods/740793",
+    "videoUrl": "https://youtu.be/Yi5Ds0zSubw",
+    "victors": [
+      {
+        "name": "fmario64z",
+        "link": "https://youtu.be/Yi5Ds0zSubw"
+      }
+    ]
+  },
+  {
     "name": "28 ROUND 3",
     "mode": "Raig Mode",
     "notebooks": "288 / 16",
