@@ -1472,6 +1472,10 @@
       {
         "name": "Zen_etd",
         "link": "https://youtu.be/FuATKVXAYDw?is=U9A0ecvUl6Y4pOPx"
+      },
+      {
+        "name": "Ash",
+        "link": "https://youtu.be/mdXtPEmOL_A?is=lrJlT0WXbDgDRPri"
       }
     ]
   },
@@ -1973,6 +1977,10 @@
       {
         "name": "Randomtags",
         "link": "https://youtu.be/onyLQNP0CHU?si=KjOSQLupdNU8mVF_"
+      },
+      {
+        "name": "Ash",
+        "link": "https://youtu.be/t3YV4Rh_3Lk?is=zNCcIYANbIy8aI4t"
       }
     ]
   },
@@ -2126,42 +2134,6 @@
       }
     ]
   },
-   {
-    "name": "THE NUMBERSLOP HUMAN LIMIT",
-    "mode": null,
-    "notebooks": 100,
-    "loops": null,
-    "tags": [
-      "Hyperspeed",
-	  "Notebooks (100+)"
-    ],
-    "creator": "Goobium",
-    "verifier": "Aurii",
-    "modLink": "https://gamebanana.com/mods/746706",
-    "videoUrl": "https://youtu.be/6_cNDBMlgBE?si=F0SBRy18yPpYthD0",
-    "victors": [
-      {
-        "name": "Aurii",
-        "link": "https://youtu.be/6_cNDBMlgBE?si=F0SBRy18yPpYthD0"
-      },
-      {
-        "name": "JohnDoesRandom",
-        "link": "https://youtu.be/-aezNQb-vZg?si=HRNGlheaMukUOQw7"
-      },
-      {
-        "name": "fmario64z",
-        "link": "https://www.youtube.com/watch?v=qiECGJKQ3LQ"
-      },
-      {
-        "name": "Zen_etd",
-        "link": "https://youtu.be/9ny887JPBX4?is=pMaizbV-rN25jFif"
-      },
-      {
-        "name": "Randomtags",
-        "link": "https://youtu.be/Lu0q4xXDnRU?si=bYVDECbP7woPdLzS"
-      }
-    ]
-  },
   {
     "name": "THOUSAND",
     "mode": "Hard Mode",
@@ -2227,6 +2199,42 @@
       {
         "name": "Randomtags",
         "link": "https://www.youtube.com/watch?v=D3lVP5mKaHM"
+      }
+    ]
+  },
+   {
+    "name": "THE NUMBERSLOP HUMAN LIMIT",
+    "mode": null,
+    "notebooks": 100,
+    "loops": null,
+    "tags": [
+      "Hyperspeed",
+	  "Notebooks (100+)"
+    ],
+    "creator": "Goobium",
+    "verifier": "Aurii",
+    "modLink": "https://gamebanana.com/mods/746706",
+    "videoUrl": "https://youtu.be/6_cNDBMlgBE?si=F0SBRy18yPpYthD0",
+    "victors": [
+      {
+        "name": "Aurii",
+        "link": "https://youtu.be/6_cNDBMlgBE?si=F0SBRy18yPpYthD0"
+      },
+      {
+        "name": "JohnDoesRandom",
+        "link": "https://youtu.be/-aezNQb-vZg?si=HRNGlheaMukUOQw7"
+      },
+      {
+        "name": "fmario64z",
+        "link": "https://www.youtube.com/watch?v=qiECGJKQ3LQ"
+      },
+      {
+        "name": "Zen_etd",
+        "link": "https://youtu.be/9ny887JPBX4?is=pMaizbV-rN25jFif"
+      },
+      {
+        "name": "Randomtags",
+        "link": "https://youtu.be/Lu0q4xXDnRU?si=bYVDECbP7woPdLzS"
       }
     ]
   },
@@ -2603,6 +2611,26 @@
     ]
   },
   {
+    "name": "NVIDIA QUADRO RTX 8000 (top1 and GPUslop)",
+    "mode": "Story Mode",
+    "notebooks": 4608,
+    "loops": null,
+    "tags": [
+      "Hyperspeed",
+      "Notebooks (100+)"
+    ],
+    "creator": "2468aldi",
+    "verifier": "Ash",
+    "modLink": "https://gamebanana.com/mods/755119",
+    "videoUrl": "https://youtu.be/vshDgFu57LA?is=4pcpX2ZkgtIrB1Sk",
+    "victors": [
+      {
+        "name": "Ash",
+        "link": "https://youtu.be/vshDgFu57LA?is=4pcpX2ZkgtIrB1Sk"
+      }
+    ]
+  },
+  {
     "name": "THREE TIMES PLUS ONE",
     "mode": "Story Mode",
     "notebooks": 388,
@@ -2923,6 +2951,10 @@
       {
         "name": "zodiumm",
         "link": "https://www.youtube.com/watch?v=9PsIpVFdfm0"
+      },
+      {
+        "name": "Ash",
+        "link": "https://youtu.be/EQFOdwo6gQ8?is=VKd_IwacJqpHDIoB"
       }
     ]
   },
@@ -4453,6 +4485,14 @@
       {
         "name": "Nooby124",
         "link": "https://www.youtube.com/watch?v=ntbI07NeoJ4"
+      },
+      {
+        "name": "epicbackroomslevels",
+        "link": "https://www.youtube.com/watch?v=Sql5Y7ikPbY"
+      },
+      {
+        "name": "Ash",
+        "link": "https://youtu.be/-Ut-SrzicwA?is=kz_Xgll_8IcVlQEa"
       }
     ]
   },
